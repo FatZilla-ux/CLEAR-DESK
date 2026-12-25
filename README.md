@@ -1,68 +1,97 @@
-# Haq Finder
+# ✦ ClearDesk
 
-Mobile voice helper for checking government scheme eligibility and guiding users one step at a time in Bengali, Hindi, and English (Sarvam Year-End Hackathon).
+### **Every rule, made clear.**
 
-> **Core rule:** The LLM never decides eligibility. It only extracts structured answers from speech and explains results computed by the deterministic JSON rule engine.
+> A calm, voice-guided helper that turns confusing rules, forms, and everyday visits into simple, step-by-step guidance — in **Bengali**, **Hindi**, and **English**.
 
-## Current Status (Day 1 — Dec 25, 2026)
+**বাংলা:** প্রতিটি নিয়ম, সহজ ভাষায়। &nbsp;·&nbsp; **हिन्दी:** हर नियम, आसान भाषा में।
 
-- Git repository initialized with `.gitignore` (blocks `.env`, SQLite DBs, caches, uploads) and `.env.example`
-- FastAPI backend skeleton in `backend/` with:
-  - SQLite storage (`sessions`, `answers`, `audio_cache`, `usage_log`) with 24-hour TTL purge and cascading delete
-  - Bearer token session authentication (SHA-256 hashed in DB, constant-time check)
-  - Per-IP and per-session sliding-window rate limiting
-  - Daily backend spend cap backed by `usage_log`
-  - Upload MIME/size guards (audio & document images never saved to disk)
-  - Approved-message-only `POST /v1/speak` (never accepts free text from clients)
-  - Transcript/numeric confirmation gate before committing sensitive fields (`last_exam_percentage`, `annual_family_income_inr`)
-  - Zero-credit `MockSarvamClient` (default `SARVAM_MODE=mock`)
-- Deterministic rule engine (`backend/app/rule_engine.py`) enforcing source links, verification dates, effective date ranges, and Kleene 3-valued logic
-- First scheme pack: `packs/wb_students/` with `wb_svmcm` (Swami Vivekananda Merit-cum-Means Scholarship, West Bengal, `bn`/`hi`/`en`)
+---
 
-## Quickstart (Local Development)
+## Why We Built ClearDesk
 
-```powershell
-# 1. Create and activate venv (already created as .venv/)
-python -m venv .venv
-.venv\Scripts\pip install -r backend\requirements.txt
+Standing at a counter in a bank, post office, hospital, or college can feel overwhelming. Official notices are long, forms use unfamiliar words, and people often leave unsure whether a rule applies to them or which papers to bring — only to come back and stand in line all over again.
 
-# 2. Copy env template (keep SARVAM_MODE=mock during Day 1-2 development)
-copy .env.example .env
+**ClearDesk was built to remove that confusion before your turn arrives.**
 
-# 3. Run backend tests (always mocked — 0 Sarvam credits spent)
-.venv\Scripts\python -m pytest -c backend\pyproject.toml backend\tests
+Whether someone is visiting an office for the first time, prefers listening over reading, or is a family member helping a parent, ClearDesk walks them through one calm question at a time and explains every answer in plain words.
 
-# 3b. Optional one-shot live smoke test (TTS -> STT -> sarvam-105b-conversations; ~₹0.08 first run, reuses WAV fixture after)
-.venv\Scripts\python backend\scripts\smoke_sarvam.py
+---
 
-# 4. Run API server
-.venv\Scripts\python -m uvicorn backend.app.main:app --reload
+## Not Limited to One Office
 
-# 5. Run the web frontend (Pantone fluid glass + neo-brutalist mobile-first UI)
-npm --prefix frontend install
-npm --prefix frontend run dev
-```
+ClearDesk is designed as an **everyday guide for simplifying any confusing rule, notice, or visit** — not just one scheme or one group of people.
 
-Open `http://127.0.0.1:5173` while the FastAPI backend is running on port `8000` (Vite proxies `/v1` and `/health` automatically).
+To show how it works right now, **16 checked guides across 4 everyday starting areas** are ready to try today, and more offices and rules can easily be added over time.
 
-## API Endpoints
+| Starting Area | Ready Guides Included Today |
+| :--- | :--- |
+| **Banks** | Zero-balance bank accounts, low-cost life cover, accident cover, and monthly pension plans |
+| **Post Office** | Girl-child savings, senior citizen savings, monthly income plans, and long-term savings |
+| **Hospitals** | Family cashless health cover, senior citizen health support, safe delivery support, plus a step-by-step hospital visit checklist |
+| **Students** | Merit scholarships, minority scholarships, girl-student grants, reserved-category support, and student education credit |
 
-| Endpoint | Purpose |
-| --- | --- |
-| `GET /health` | Health status, Sarvam mode, loaded packs, daily spend |
-| `GET /v1/packs?language=en\|hi\|bn` | List available service packs |
-| `POST /v1/sessions` | Create session (requires `consent_accepted: true`), returns token + first question |
-| `POST /v1/sessions/{id}/answer` | Submit tap/text answer, confirm pending transcript, or upload audio (mocked in Day 1) |
-| `POST /v1/speak` | Synthesize audio for approved `message_id` only |
-| `POST /v1/sessions/{id}/document` | P2 document check stub (auth + upload guards; returns `501` until enabled) |
-| `DELETE /v1/sessions/{id}` | Permanently delete session and answers |
+---
 
-## Security Notes
+## What ClearDesk Can Do
 
-- Keep `SARVAM_API_KEY` only in backend environment variables (`.env`, gitignored). Never place it in Expo or any `EXPO_PUBLIC_` variable.
-- Turn on GitHub secret scanning before pushing.
-- Never enter or store Aadhaar numbers or real user recordings in demos.
+| Feature | How It Helps |
+| :--- | :--- |
+| **Speak or Tap** | Answer by holding the microphone button in Bengali, Hindi, or English — or simply tap large, easy-to-read buttons. No typing needed. |
+| **One Question at a Time** | No long, intimidating forms. Just one clear step after another, with simple format hints shown upfront. |
+| **Double-Check Before Moving On** | Important numbers like age, family income, or exam marks are repeated back so you can confirm or fix them immediately. |
+| **Clear, Honest Outcomes** | Always gives a plain answer: **Likely eligible**, **Needs more info**, **Does not match**, or **Check at help desk**. |
+| **Proof, Not Guesswork** | Every result explains which rules matched or missed, shows the official portal link, and notes the date the information was last checked. |
+| **Take-Home Papers Checklist** | Lists the exact documents to bring (clearly marking optional items), lets you tick them off, and prints a clean slip so you queue only once. |
+| **Hospital Visit Guide** | A separate calm checklist for clinics and hospitals that tracks registration, tests, medicines, and follow-up steps — reminding you what is still left. |
+| **Ask ClearDesk Helper Anytime** | A polite, always-available helper on every screen that answers questions about rules, papers, and next steps by voice or text. |
+| **Instant One-Tap Examples** | Four made-up example profiles let anyone immediately see how ClearDesk checks a case before entering their own details. |
+| **Built-In Search & Undo** | Quickly search across all 16 ready guides from the top bar. Clearing answers or unticking items supports instant undo instead of annoying pop-ups. |
+| **Read Aloud Support** | Questions, promises, and results can be read aloud for people who find reading difficult. |
 
-## Rule Verification Note
+---
 
-`packs/wb_students/schemes/wb_svmcm.json` (`version: 2026-27.1`) was cross-checked on **25 December 2026** from `myScheme`, `Vikaspedia`, WB university/college guidelines, and `svmcm.wb.gov.in` / `svmcm.wbhed.gov.in` summaries. Before any public launch, re-verify the live 2026–27 official PDF notice on `svmcm.wb.gov.in` for exact open/close deadlines and eligible gap-year pass-out years.
+## How One Visit Works
+
+1. **Choose your language** — Bengali, Hindi, or English.
+2. **Pick where you need help** — or search for a specific guide directly.
+3. **Read or hear the privacy promise** — ClearDesk asks permission first before using your voice.
+4. **Answer simple questions** — speak naturally or tap clear choices; go back and change an earlier answer anytime.
+5. **See your answer & carry your slip** — view the clear reasons, official link, documents list, and printable next steps.
+
+> **A core promise:** Answers never come from guessing. Voice helps listen and explain politely, while every eligibility result strictly follows published official rules.
+
+---
+
+## Built for Trust, Respect & Accessibility
+
+- **No login required** — open it and start in seconds.
+- **No Aadhaar numbers requested or saved** — ever.
+- **No voice recordings or personal chats stored** — short voice clips are used only to hear your answer and are not kept.
+- **Clear your answers anytime** — remove all your entered answers with one tap.
+- **Polite & focused helper** — stays strictly respectful and answers only about guides, documents, and next steps.
+- **Designed for everyone** — large readable text, high contrast, calm flat colors, clear keyboard focus, and easy-to-hit buttons so both first-time visitors and helpers can use it comfortably.
+
+---
+
+## Who It Helps
+
+- **First-time visitors** who feel unsure which counter or paper is right.
+- **People who prefer speaking and listening** over reading dense text.
+- **Family members and community volunteers** guiding parents, elders, or students.
+- **Shared help desks and kiosks** where someone can check in minutes and print a clean take-home slip.
+
+---
+
+## Important Note
+
+- All example profiles shown inside ClearDesk use **made-up details** for demonstration only.
+- Information inside the starter guides was cross-checked from public official sources in December 2026. Because official notices, dates, and limits can change, always confirm final deadlines and details on the linked official website or at the office help desk before applying.
+- ClearDesk does **not** submit applications on your behalf, store Aadhaar numbers, give medical advice, or show live train status.
+
+---
+
+<p align="center">
+  <strong>ClearDesk</strong> · Built for the Sarvam Year-End Hackathon 2026<br/>
+  Making everyday rules simpler, calmer, and easier to understand in Bengali, Hindi, and English.
+</p>
