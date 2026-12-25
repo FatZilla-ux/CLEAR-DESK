@@ -8,7 +8,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
-from fastapi import APIRouter, Depends, Header, HTTPException, Request, status
+from fastapi import APIRouter, Depends, Header, HTTPException, Request, Response, status
 from fastapi.responses import JSONResponse
 from pydantic import ValidationError
 
@@ -146,6 +146,11 @@ def _evaluate_pack(
         evaluate_scheme(scheme, answers, language, as_of=as_of)
         for scheme in loaded_pack.schemes
     ]
+
+
+@router.head("/health", include_in_schema=False)
+def health_head() -> Response:
+    return Response(status_code=200)
 
 
 @router.get("/health", response_model=HealthResponse, tags=["system"])

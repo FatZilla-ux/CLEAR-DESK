@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Response
 from fastapi.middleware.cors import CORSMiddleware
 
 from .api.v1 import router as v1_router
@@ -49,6 +49,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.get("/", include_in_schema=False)
     def root() -> dict[str, str]:
         return {"service": "ClearDesk API", "status": "ok"}
+
+    @app.head("/", include_in_schema=False)
+    def root_head() -> Response:
+        return Response(status_code=200)
 
     app.include_router(v1_router)
     return app
