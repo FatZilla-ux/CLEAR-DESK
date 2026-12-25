@@ -1,0 +1,476 @@
+{
+  "scheme_id": "wb_svmcm",
+  "name": {
+    "en": "Swami Vivekananda Merit-cum-Means Scholarship (SVMCM)",
+    "hi": "स्वामी विवेकानंद मेरिट-कम-मीन्स छात्रवृत्ति (SVMCM)",
+    "bn": "স্বামী বিবেকানন্দ মেরিট-কাম-মিনস বৃত্তি (SVMCM)"
+  },
+  "department": "Higher Education Department, Government of West Bengal",
+  "state": "West Bengal",
+  "application_url": "https://svmcm.wb.gov.in/",
+  "source_url": "https://svmcm.wbhed.gov.in/",
+  "alternate_source_urls": [
+    "https://www.myscheme.gov.in/"
+  ],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-07-01",
+  "effective_until": "2027-06-30",
+  "version": "2026-27.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Rules cross-checked from myScheme, Vikaspedia, WB university/college guidelines, and svmcm.wb.gov.in / svmcm.wbhed.gov.in summaries on 25 Dec 2026. Re-check the latest 2026-27 official notice PDF on svmcm.wb.gov.in for exact application deadlines and allowed gap-year pass-out years.",
+    "hi": "25 दिसंबर 2026 को myScheme, विकासपीडिया, पश्चिम बंगाल विश्वविद्यालय/कॉलेज दिशानिर्देशों और svmcm.wb.gov.in / svmcm.wbhed.gov.in सारांश से नियम जांचे गए। सटीक अंतिम तिथि और मान्य गैप-ईयर वर्षों के लिए svmcm.wb.gov.in पर 2026-27 की आधिकारिक सूचना PDF देखें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে myScheme, বিকাশপিডিয়া, পশ্চিমবঙ্গ বিশ্ববিদ্যালয়/কলেজ নির্দেশিকা ও svmcm.wb.gov.in / svmcm.wbhed.gov.in সারাংশ থেকে নিয়ম যাচাই করা হয়েছে। সঠিক আবেদনের শেষ তারিখ ও অনুমোদিত গ্যাপ-ইয়ার বছরের জন্য svmcm.wb.gov.in-এর ২০২৬-২৭ সরকারি বিজ্ঞপ্তি PDF দেখে নিন।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "wb_svmcm_likely_eligible",
+    "needs_information": "wb_svmcm_needs_info",
+    "does_not_match": "wb_svmcm_does_not_match",
+    "not_verified": "wb_svmcm_not_verified"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "svmcm_root",
+    "label": {
+      "en": "SVMCM overall eligibility",
+      "hi": "SVMCM कुल पात्रता",
+      "bn": "SVMCM সামগ্রিক যোগ্যতা"
+    },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "rule_wb_domicile",
+        "label": {
+          "en": "Permanent resident of West Bengal",
+          "hi": "पश्चिम बंगाल के स्थायी निवासी",
+          "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা"
+        },
+        "field": "is_wb_domicile",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "rule_wb_regular_course",
+        "label": {
+          "en": "Regular full-time course inside West Bengal",
+          "hi": "पश्चिम बंगाल के अंदर नियमित फुल-टाइम कोर्स",
+          "bn": "পশ্চিমবঙ্গের ভেতরে নিয়মিত ফুল-টাইম কোর্স"
+        },
+        "field": "studying_in_wb_regular_course",
+        "op": "eq",
+        "value": true,
+        "note": {
+          "en": "Distance/open-school or open-university courses are generally not eligible.",
+          "hi": "डिस्टेंस या ओपन यूनिवर्सिटी कोर्स सामान्यतः पात्र नहीं होते।",
+          "bn": "ডিস্ট্যান্স বা ওপেন ইউনিভার্সিটির কোর্স সাধারণত যোগ্য নয়।"
+        }
+      },
+      {
+        "type": "condition",
+        "id": "rule_non_minority_portal_routing",
+        "label": {
+          "en": "Applies via general SVMCM portal (not routed to Aikyashree)",
+          "hi": "सामान्य SVMCM पोर्टल के माध्यम से आवेदन (ऐक्यश्री नहीं)",
+          "bn": "সাধারণ SVMCM পোর্টালের মাধ্যমে আবেদন (ঐক্যশ্রী নয়)"
+        },
+        "field": "is_minority_community",
+        "op": "eq",
+        "value": false,
+        "note": {
+          "en": "Students from notified minority communities apply for SVMCM through the WBMDFC Aikyashree portal instead.",
+          "hi": "अधिसूचित अल्पसंख्यक समुदायों के छात्र WBMDFC ऐक्यश्री पोर्टल से SVMCM के लिए आवेदन करते हैं।",
+          "bn": "সংখ্যালঘু সম্প্রদায়ের ছাত্রছাত্রীরা WBMDFC ঐক্যশ্রী পোর্টালের মাধ্যমে SVMCM-এর জন্য আবেদন করেন।"
+        }
+      },
+      {
+        "type": "condition",
+        "id": "rule_no_dual_scholarship",
+        "label": {
+          "en": "No other government scholarship for the same course",
+          "hi": "इसी कोर्स के लिए कोई अन्य सरकारी छात्रवृत्ति नहीं",
+          "bn": "একই কোর্সের জন্য অন্য কোনো সরকারি বৃত্তি নেই"
+        },
+        "field": "receives_other_govt_scholarship",
+        "op": "eq",
+        "value": false,
+        "note": {
+          "en": "One-time grants and tuition fee waivers are allowed.",
+          "hi": "एकमुश्त अनुदान और फीस माफी मान्य है।",
+          "bn": "এককালীন অনুদান ও ফি মকুব অনুমোদিত।"
+        }
+      },
+      {
+        "type": "any",
+        "id": "rule_course_level_criteria",
+        "label": {
+          "en": "Course-level marks and family income threshold",
+          "hi": "कोर्स स्तर के अनुसार अंक और परिवार की आय सीमा",
+          "bn": "কোর্সের স্তর অনুযায়ী নম্বর ও পারিবারিক আয়ের সীমা"
+        },
+        "rules": [
+          {
+            "type": "all",
+            "id": "branch_hs_ug_diploma",
+            "label": {
+              "en": "Class 11-12 / UG / Diploma rules",
+              "hi": "कक्षा 11-12 / स्नातक / डिप्लोमा नियम",
+              "bn": "একাদশ-দ্বাদশ / স্নাতক / ডিপ্লোমা নিয়ম"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "in",
+                "value": ["hs", "ug", "ug_engineering", "diploma"]
+              }
+            ],
+            "rules": [
+              {
+                "type": "condition",
+                "id": "rule_marks_hs_ug_diploma",
+                "label": {
+                  "en": "At least 60% in last qualifying exam",
+                  "hi": "पिछली योग्यता परीक्षा में कम से कम 60% अंक",
+                  "bn": "গত যোগ্যতা নির্ণায়ক পরীক্ষায় অন্তত ৬০% নম্বর"
+                },
+                "field": "last_exam_percentage",
+                "op": "gte",
+                "value": 60
+              },
+              {
+                "type": "condition",
+                "id": "rule_income_hs_ug_diploma",
+                "label": {
+                  "en": "Annual family income ≤ ₹2,50,000",
+                  "hi": "वार्षिक पारिवारिक आय ≤ ₹2,50,000",
+                  "bn": "বার্ষিক পারিবারিক আয় ≤ ₹২,৫০,০০০"
+                },
+                "field": "annual_family_income_inr",
+                "op": "lte",
+                "value": 250000
+              }
+            ]
+          },
+          {
+            "type": "all",
+            "id": "branch_pg_general",
+            "label": {
+              "en": "PG General (Arts, Commerce, B.Ed.) rules",
+              "hi": "स्नातकोत्तर सामान्य नियम",
+              "bn": "স্নাতকোত্তর সাধারণ নিয়ম"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "eq",
+                "value": "pg_general"
+              }
+            ],
+            "rules": [
+              {
+                "type": "condition",
+                "id": "rule_marks_pg_general",
+                "label": {
+                  "en": "At least 53% in graduation (Honours)",
+                  "hi": "स्नातक (ऑनर्स) में कम से कम 53% अंक",
+                  "bn": "স্নাতক (অনার্স)-এ অন্তত ৫৩% নম্বর"
+                },
+                "field": "last_exam_percentage",
+                "op": "gte",
+                "value": 53
+              },
+              {
+                "type": "condition",
+                "id": "rule_income_pg_general",
+                "label": {
+                  "en": "Annual family income ≤ ₹2,50,000",
+                  "hi": "वार्षिक पारिवारिक आय ≤ ₹2,50,000",
+                  "bn": "বার্ষিক পারিবারিক আয় ≤ ₹২,৫০,০০০"
+                },
+                "field": "annual_family_income_inr",
+                "op": "lte",
+                "value": 250000
+              }
+            ]
+          },
+          {
+            "type": "all",
+            "id": "branch_pg_technical",
+            "label": {
+              "en": "PG Science / Engineering / Pharmacy rules",
+              "hi": "स्नातकोत्तर विज्ञान / इंजीनियरिंग / फार्मेसी नियम",
+              "bn": "স্নাতকোত্তর বিজ্ঞান / ইঞ্জিনিয়ারিং / ফার্মেসি নিয়ম"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "eq",
+                "value": "pg_technical"
+              }
+            ],
+            "rules": [
+              {
+                "type": "condition",
+                "id": "rule_marks_pg_technical",
+                "label": {
+                  "en": "At least 55% in graduation",
+                  "hi": "स्नातक में कम से कम 55% अंक",
+                  "bn": "স্নাতকে অন্তত ৫৫% নম্বর"
+                },
+                "field": "last_exam_percentage",
+                "op": "gte",
+                "value": 55
+              },
+              {
+                "type": "condition",
+                "id": "rule_income_pg_technical",
+                "label": {
+                  "en": "Annual family income ≤ ₹2,50,000",
+                  "hi": "वार्षिक पारिवारिक आय ≤ ₹2,50,000",
+                  "bn": "বার্ষিক পারিবারিক আয় ≤ ₹২,৫০,০০০"
+                },
+                "field": "annual_family_income_inr",
+                "op": "lte",
+                "value": 250000
+              }
+            ]
+          },
+          {
+            "type": "all",
+            "id": "branch_pg_kanyashree_k3",
+            "label": {
+              "en": "Kanyashree (K2/K3) PG rules",
+              "hi": "कन्याश्री (K2/K3) स्नातकोत्तर नियम",
+              "bn": "কন্যাশ্রী (K2/K3) স্নাতকোত্তর নিয়ম"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "eq",
+                "value": "pg_kanyashree_k3"
+              }
+            ],
+            "rules": [
+              {
+                "type": "condition",
+                "id": "rule_marks_kanyashree_k3",
+                "label": {
+                  "en": "At least 45% in graduation (income ceiling waived for K-3 PG)",
+                  "hi": "स्नातक में कम से कम 45% अंक (K-3 PG में आय सीमा नहीं)",
+                  "bn": "স্নাতকে অন্তত ৪৫% নম্বর (K-3 PG-তে আয়ের সীমা নেই)"
+                },
+                "field": "last_exam_percentage",
+                "op": "gte",
+                "value": 45
+              }
+            ]
+          },
+          {
+            "type": "all",
+            "id": "branch_phd",
+            "label": {
+              "en": "M.Phil. / Ph.D. rules",
+              "hi": "एम.फिल. / पीएच.डी. नियम",
+              "bn": "এম.ফিল. / পিএইচ.ডি. নিয়ম"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "eq",
+                "value": "phd"
+              }
+            ],
+            "rules": [
+              {
+                "type": "condition",
+                "id": "rule_marks_phd",
+                "label": {
+                  "en": "At least 55% in postgraduate exam",
+                  "hi": "स्नातकोत्तर परीक्षा में कम से कम 55% अंक",
+                  "bn": "স্নাতকোত্তর পরীক্ষায় অন্তত ৫৫% নম্বর"
+                },
+                "field": "last_exam_percentage",
+                "op": "gte",
+                "value": 55
+              },
+              {
+                "type": "condition",
+                "id": "rule_income_phd",
+                "label": {
+                  "en": "Annual family income ≤ ₹2,50,000",
+                  "hi": "वार्षिक पारिवारिक आय ≤ ₹2,50,000",
+                  "bn": "বার্ষিক পারিবারিক আয় ≤ ₹২,৫০,০০০"
+                },
+                "field": "annual_family_income_inr",
+                "op": "lte",
+                "value": 250000
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "doc_marksheet",
+      "label": {
+        "en": "Mark sheet of last qualifying exam (front and back)",
+        "hi": "पिछली योग्यता परीक्षा की मार्कशीट (आगे और पीछे दोनों तरफ)",
+        "bn": "গত যোগ্যতা নির্ণায়ক পরীক্ষার মার্কশিট (সামনে ও পিছনে)"
+      },
+      "required": true
+    },
+    {
+      "id": "doc_madhyamik_admit",
+      "label": {
+        "en": "Madhyamik (Class 10) admit card or equivalent age proof",
+        "hi": "माध्यमिक (कक्षा 10) एडमिट कार्ड या समकक्ष आयु प्रमाण",
+        "bn": "মাধ্যমিক (দশম শ্রেণি) অ্যাডমিট কার্ড বা সমতুল্য বয়সের প্রমাণ"
+      },
+      "required": true
+    },
+    {
+      "id": "doc_admission_receipt",
+      "label": {
+        "en": "Current year admission receipt / fee receipt",
+        "hi": "चालू वर्ष की प्रवेश रसीद / फीस रसीद",
+        "bn": "চলতি বছরের ভর্তির রসিদ / ফি রসিদ"
+      },
+      "required": true
+    },
+    {
+      "id": "doc_income_certificate",
+      "label": {
+        "en": "Family income certificate from BDO, SDO, or authorized municipal/Group-A officer",
+        "hi": "BDO, SDO या अधिकृत नगर निकाय / ग्रुप-A अधिकारी का पारिवारिक आय प्रमाणपत्र",
+        "bn": "BDO, SDO বা অনুমোদিত পৌরসভা / গ্রুপ-A অফিসারের দেওয়া পারিবারিক আয়ের শংসাপত্র"
+      },
+      "required": true,
+      "when": [
+        {
+          "field": "course_level",
+          "op": "neq",
+          "value": "pg_kanyashree_k3"
+        }
+      ]
+    },
+    {
+      "id": "doc_domicile_proof",
+      "label": {
+        "en": "Domicile proof (Voter ID, Ration Card, or competent authority certificate)",
+        "hi": "निवास प्रमाण (वोटर आईडी, राशन कार्ड या सक्षम अधिकारी का प्रमाणपत्र)",
+        "bn": "বাসিন্দা প্রমাণপত্র (ভোটার আইডি, রেশন কার্ড বা উপযুক্ত কর্তৃপক্ষের শংসাপত্র)"
+      },
+      "required": true,
+      "note": {
+        "en": "Do not enter or store your Aadhaar number in Haq Finder; keep your original ID with you only when applying on the official portal.",
+        "hi": "हक फाइंडर में आधार नंबर दर्ज या सेव न करें; आधिकारिक पोर्टल पर आवेदन करते समय ही अपना मूल पहचानपत्र पास रखें।",
+        "bn": "হক ফাইন্ডারে আধার নম্বর দেবেন না বা সংরক্ষণ করবেন না; সরকারি পোর্টালে আবেদনের সময়ই শুধু আসল পরিচয়পত্র সঙ্গে রাখুন।"
+      }
+    },
+    {
+      "id": "doc_bank_passbook",
+      "label": {
+        "en": "Active bank passbook in the student's own name (with IFSC)",
+        "hi": "छात्र के अपने नाम से सक्रिय बैंक पासबुक (IFSC सहित)",
+        "bn": "ছাত্র/ছাত্রীর নিজের নামে সক্রিয় ব্যাংক পাসবুক (IFSC সহ)"
+      },
+      "required": true
+    },
+    {
+      "id": "doc_hoi_verification",
+      "label": {
+        "en": "Institution verification certificate signed by Head of Institution (HOI)",
+        "hi": "संस्थान के प्रमुख (HOI) द्वारा हस्ताक्षरित सत्यापन प्रमाणपत्र",
+        "bn": "শিক্ষাপ্রতিষ্ঠানের প্রধান (HOI) স্বাক্ষরিত ভেরিফিকেশন শংসাপত্র"
+      },
+      "required": true
+    },
+    {
+      "id": "doc_photo_signature",
+      "label": {
+        "en": "Scanned passport-size photograph and signature",
+        "hi": "स्कैन किया हुआ पासपोर्ट फोटो और हस्ताक्षर",
+        "bn": "স্ক্যান করা পাসপোর্ট সাইজ ছবি ও স্বাক্ষর"
+      },
+      "required": true
+    },
+    {
+      "id": "doc_kanyashree_id",
+      "label": {
+        "en": "Valid Kanyashree (K2) beneficiary proof",
+        "hi": "वैध कन्याश्री (K2) लाभार्थी प्रमाण",
+        "bn": "বৈধ কন্যাশ্রী (K2) প্রাপকের প্রমাণপত্র"
+      },
+      "required": true,
+      "when": [
+        {
+          "field": "course_level",
+          "op": "eq",
+          "value": "pg_kanyashree_k3"
+        }
+      ]
+    },
+    {
+      "id": "doc_year_gap_certificate",
+      "label": {
+        "en": "Year Gap Certificate / self-declaration countersigned by Head of Institution",
+        "hi": "गैप वर्ष प्रमाणपत्र / संस्थान प्रमुख (HOI) द्वारा प्रतिहस्ताक्षरित घोषणापत्र",
+        "bn": "ইয়ার গ্যাপ সার্টিফিকেট / শিক্ষাপ্রতিষ্ঠানের প্রধান (HOI) স্বাক্ষরিত ঘোষণাপত্র"
+      },
+      "required": true,
+      "when": [
+        {
+          "field": "has_year_gap",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "note": {
+        "en": "Confirm in the latest 2026-27 official SVMCM notice whether your pass-out year is accepted.",
+        "hi": "नवीनतम 2026-27 आधिकारिक SVMCM सूचना में जांच लें कि आपका उत्तीर्ण वर्ष मान्य है या नहीं।",
+        "bn": "সর্বশেষ ২০২৬-২৭ সরকারি SVMCM বিজ্ঞপ্তিতে দেখে নিন আপনার পাস করার বছরটি গ্রহণযোগ্য কি না।"
+      }
+    }
+  ],
+  "apply_location": {
+    "en": "Apply online at the official SVMCM portal (svmcm.wb.gov.in), then verify with your school/college office.",
+    "hi": "आधिकारिक SVMCM पोर्टल (svmcm.wb.gov.in) पर ऑनलाइन आवेदन करें, फिर अपने स्कूल/कॉलेज कार्यालय से सत्यापन करवाएं।",
+    "bn": "সরকারি SVMCM পোর্টালে (svmcm.wb.gov.in) অনলাইনে আবেদন করুন, তারপর আপনার স্কুল/কলেজ অফিস থেকে যাচাই করিয়ে নিন।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Check the latest 2026-27 official notice and dates on svmcm.wb.gov.in.",
+        "hi": "svmcm.wb.gov.in पर नवीनतम 2026-27 आधिकारिक सूचना और तिथियां देखें।",
+        "bn": "svmcm.wb.gov.in-এ সর্বশেষ ২০২৬-২৭ সরকারি বিজ্ঞপ্তি ও তারিখ দেখে নিন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Get your family income certificate signed by the authorized BDO, SDO, or municipal/Group-A officer (not needed for Kanyashree K-3 PG).",
+        "hi": "अधिकृत BDO, SDO या नगर निकाय/ग्रुप-A अधिकारी से पारिवारिक आय प्रमाणपत्र बनवाएं (कन्याश्री K-3 PG के लिए आवश्यक नहीं)।",
+        "bn": "অনুমোদিত BDO, SDO বা পৌরসভা/গ্রুপ-A অফিসারের কাছ থেকে আয়ের শংসাপত্র সংগ্রহ করুন (কন্যাশ্রী K-3 PG-এর জন্য প্রয়োজন নেই)।"
+      }
+    },
+    {
+      "step_number": 3,
+      "instruction": {
+        "en": "Register and fill the fresh application on svmcm.wb.gov.in, upload scanned documents, and submit.",
+        "hi": "svmcm.wb.gov.in पर पंजीकरण कर नया आवेदन भरें, स्कैन किए दस्तावेज अपलोड करें और सबमिट करें।",
+        "bn": "svmcm.wb.gov.in-এ নিবন্ধন করে নতুন আবেদন পূরণ করুন, স্ক্যান করা নথি আপলোড করুন এবং জমা দিন।"
+      }
+    },
+    {
+      "step_number": 4,
+      "instruction": {
+        "en": "Keep the printed application and notify your school/college office so the Head of Institution verifies your form online.",
+        "hi": "प्रिंटेड आवेदन सुरक्षित रखें और अपने स्कूल/कॉलेज कार्यालय को सूचित करें ताकि संस्थान प्रमुख ऑनलाइन सत्यापन कर सकें।",
+        "bn": "আবেদনের প্রিন্ট কপি সংরক্ষণ করুন এবং আপনার স্কুল/কলেজ অফিসে জানান যাতে প্রতিষ্ঠান প্রধান অনলাইনে যাচাই করতে পারেন।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "scheme_id": "wb_swasthya_sathi",
+  "name": {
+    "en": "Swasthya Sathi (₹5 Lakh Cashless Family Health Cover)",
+    "hi": "स्वास्थ्य साथी (₹5 लाख कैशलेस परिवार स्वास्थ्य कवर)",
+    "bn": "স্বাস্থ্য সাথী (₹৫ লক্ষ ক্যাশলেস পারিবারিক স্বাস্থ্য বিমা)"
+  },
+  "department": "Department of Health & Family Welfare, Government of West Bengal",
+  "state": "West Bengal",
+  "application_url": "https://swasthyasathi.gov.in/",
+  "source_url": "https://swasthyasathi.gov.in/",
+  "alternate_source_urls": ["https://www.myscheme.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from swasthyasathi.gov.in on 25 Dec 2026. No income cap; smart card issued in the name of the female head of family. 24x7 toll-free helpline: 1800-345-5384.",
+    "hi": "25 दिसंबर 2026 को swasthyasathi.gov.in से सत्यापित। कोई आय सीमा नहीं; स्मार्ट कार्ड परिवार की महिला मुखिया के नाम बनता है। हेल्पलाइन: 1800-345-5384।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে swasthyasathi.gov.in থেকে যাচাইকৃত। আয়ের সীমা নেই; স্মার্ট কার্ড পরিবারের মহিলা প্রধানের নামে হয়। হেল্পলাইন: ১৮০০-৩৪৫-৫৩৮৪।"
+  },
+  "summary_message_ids": { "likely_eligible": "health_ss_ok" },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "ss_wb_root",
+    "label": { "en": "Swasthya Sathi eligibility", "hi": "स्वास्थ्य साथी पात्रता", "bn": "স্বাস্থ্য সাথী যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "ss_wb_res",
+        "label": { "en": "Permanent resident family of West Bengal", "hi": "पश्चिम बंगाल का स्थायी निवासी परिवार", "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা পরিবার" },
+        "field": "is_wb_resident",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "ss_no_gov_med",
+        "label": { "en": "No regular government salary medical allowance", "hi": "नियमित सरकारी मेडिकल भत्ता नहीं", "bn": "নিয়মিত সরকারি মেডিকেল ভাতা নেই" },
+        "field": "gets_govt_medical_allowance",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "required_documents": [
+    { "id": "ss_ration", "label": { "en": "Ration card / Food Security card of all family members", "hi": "सभी सदस्यों का राशन / खाद्य सुरक्षा कार्ड", "bn": "পরিবারের সবার রেশন / খাদ্য সুরক্ষা কার্ড" }, "required": true },
+    { "id": "ss_head_id", "label": { "en": "ID proof of female head of family (keep original for enrollment camp)", "hi": "महिला मुखिया का पहचानपत्र (शिविर के समय पास रखें)", "bn": "মহিলা প্রধানের পরিচয়পত্র (ক্যাম্পে নিয়ে যান)" }, "required": true },
+    { "id": "ss_urn", "label": { "en": "Existing Swasthya Sathi URN card (if already enrolled)", "hi": "मौजूदा स्वास्थ्य साथी URN कार्ड (यदि बना हो)", "bn": "বর্তমান স্বাস্থ্য সাথী URN কার্ড (যদি থাকে)" }, "required": false }
+  ],
+  "apply_location": {
+    "en": "Check your name at swasthyasathi.gov.in or visit your local Duare Sarkar / BDO / municipal health desk.",
+    "hi": "swasthyasathi.gov.in पर अपना नाम जांचें या दुआरे सरकार / BDO / नगर निकाय स्वास्थ्य डेस्क पर जाएं।",
+    "bn": "swasthyasathi.gov.in-এ নাম দেখুন অথবা স্থানীয় দুয়ারে সরকার / BDO / পৌরসভা স্বাস্থ্য ডেস্কে যান।"
+  },
+  "next_steps": [
+    { "step_number": 1, "instruction": { "en": "Use 'Find Your Name' on swasthyasathi.gov.in to confirm if your family card already exists.", "hi": "swasthyasathi.gov.in पर 'Find Your Name' से देखें कि आपका कार्ड पहले से है या नहीं।", "bn": "swasthyasathi.gov.in-এ 'Find Your Name' দিয়ে যাচাই করুন কার্ড আগে থেকেই আছে কি না।" } },
+    { "step_number": 2, "instruction": { "en": "At any empanelled hospital, visit the Swasthya Sathi kiosk before admission (helpline: 1800-345-5384).", "hi": "सूचीबद्ध अस्पताल में भर्ती से पहले स्वास्थ्य साथी सहायता डेस्क पर जाएं (हेल्पलाइन: 1800-345-5384)।", "bn": "তালিকাভুক্ত হাসপাতালে ভর্তির আগে স্বাস্থ্য সাথী ডেস্কে যান (হেল্পলাইন: ১৮০০-৩৪৫-৫৩৮৪)।" } }
+  ]
+}

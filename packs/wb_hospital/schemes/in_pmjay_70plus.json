@@ -1,0 +1,64 @@
+{
+  "scheme_id": "in_pmjay_70plus",
+  "name": {
+    "en": "Ayushman Vay Vandana (70+ Seniors · ₹5 Lakh Cover)",
+    "hi": "आयुष्मान वय वंदना (70+ वरिष्ठ नागरिक · ₹5 लाख कवर)",
+    "bn": "আয়ুষ্মান বয় বন্দনা (৭০+ প্রবীণ নাগরিক · ₹৫ লক্ষ কভার)"
+  },
+  "department": "National Health Authority, Ministry of Health & Family Welfare",
+  "state": "All India",
+  "application_url": "https://pmjay.gov.in/",
+  "source_url": "https://pmjay.gov.in/",
+  "alternate_source_urls": ["https://www.myscheme.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from PM-JAY / PIB summaries on 25 Dec 2026. Universal for age 70+ regardless of income (CGHS/ECHS/CAPF beneficiaries must choose one scheme). Note: West Bengal residents should verify local hospital empanelment on pmjay.gov.in and also check Swasthya Sathi.",
+    "hi": "25 दिसंबर 2026 को PM-JAY / PIB सारांश से सत्यापित। 70+ के लिए आय सीमा नहीं। पश्चिम बंगाल निवासी pmjay.gov.in पर स्थानीय अस्पताल सूची जांचें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে PM-JAY / PIB সারাংশ থেকে যাচাইকৃত। ৭০+ বয়সের জন্য আয়ের সীমা নেই। পশ্চিমবঙ্গের বাসিন্দারা pmjay.gov.in-এ হাসপাতালের তালিকা যাচাই করুন।"
+  },
+  "summary_message_ids": { "likely_eligible": "health_pmjay70_ok" },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "pmjay70_root",
+    "label": { "en": "Ayushman Vay Vandana 70+ eligibility", "hi": "वय वंदना 70+ पात्रता", "bn": "বয় বন্দনা ৭০+ যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "pmjay70_age",
+        "label": { "en": "Age 70 years or older", "hi": "आयु 70 वर्ष या अधिक", "bn": "বয়স ৭০ বছর বা তার বেশি" },
+        "field": "age_years",
+        "op": "gte",
+        "value": 70
+      },
+      {
+        "type": "condition",
+        "id": "pmjay70_no_overlap",
+        "label": { "en": "Not already claiming CGHS / ECHS / Ayushman CAPF", "hi": "CGHS / ECHS / CAPF में पहले से दावा नहीं", "bn": "CGHS / ECHS / CAPF সুবিধা নিচ্ছেন না" },
+        "field": "has_cghs_echs_capf",
+        "op": "eq",
+        "value": false,
+        "note": {
+          "en": "CGHS/ECHS/CAPF beneficiaries may opt for only one public scheme at a time.",
+          "hi": "CGHS/ECHS/CAPF लाभार्थी एक समय में केवल एक योजना चुन सकते हैं।",
+          "bn": "CGHS/ECHS/CAPF প্রাপকরা একবারে যেকোনো একটি প্রকল্প বেছে নিতে পারেন।"
+        }
+      }
+    ]
+  },
+  "required_documents": [
+    { "id": "pmjay_age_proof", "label": { "en": "Age-verified government ID (for e-KYC only on official Ayushman App/portal)", "hi": "आयु प्रमाणित सरकारी पहचानपत्र (केवल आधिकारिक ऐप पर e-KYC हेतु)", "bn": "বয়স প্রমাণিত সরকারি পরিচয়পত্র (শুধু সরকারি অ্যাপে e-KYC-এর জন্য)" }, "required": true }
+  ],
+  "apply_location": {
+    "en": "Enroll via pmjay.gov.in, the official Ayushman App, or a CSC/hospital Ayushman Mitra desk.",
+    "hi": "pmjay.gov.in, आधिकारिक आयुष्मान ऐप या अस्पताल आयुष्मान मित्र डेस्क पर।",
+    "bn": "pmjay.gov.in, সরকারি আয়ুষ্মান অ্যাপ বা CSC/হাসপাতাল আয়ুষ্মান মিত্র ডেস্কে।"
+  },
+  "next_steps": [
+    { "step_number": 1, "instruction": { "en": "Check empanelled hospitals near your district on pmjay.gov.in.", "hi": "pmjay.gov.in पर अपने जिले के सूचीबद्ध अस्पताल जांचें।", "bn": "pmjay.gov.in-এ আপনার জেলার তালিকাভুক্ত হাসপাতাল দেখুন।" } },
+    { "step_number": 2, "instruction": { "en": "Complete e-KYC on the official portal/app (never share ID numbers in third-party chats).", "hi": "केवल आधिकारिक पोर्टल/ऐप पर e-KYC पूरा करें।", "bn": "শুধুমাত্র সরকারি পোর্টাল বা অ্যাপে e-KYC সম্পন্ন করুন।" } }
+  ]
+}

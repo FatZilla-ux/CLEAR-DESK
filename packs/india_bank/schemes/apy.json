@@ -1,0 +1,108 @@
+{
+  "scheme_id": "in_apy",
+  "name": {
+    "en": "Atal Pension Yojana (₹1,000–₹5,000/mo Pension)",
+    "hi": "अटल पेंशन योजना (₹1,000–₹5,000/माह पेंशन)",
+    "bn": "অটল পেনশন যোজনা (₹১,০০০–₹৫,০০০/মাস পেনশন)"
+  },
+  "department": "PFRDA / Ministry of Finance, Government of India",
+  "state": "All India",
+  "application_url": "https://www.jansuraksha.in/",
+  "source_url": "https://www.jansuraksha.in/",
+  "alternate_source_urls": ["https://www.myscheme.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from PFRDA / jansuraksha.in summaries on 25 Dec 2026. Age 18–40; income-tax payers (current or past) are ineligible to join.",
+    "hi": "25 दिसंबर 2026 को PFRDA / jansuraksha.in सारांश से सत्यापित। आयु 18–40; आयकरदाता जुड़ने के पात्र नहीं हैं।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে PFRDA / jansuraksha.in সারাংশ থেকে যাচাইকৃত। বয়স ১৮–৪০; আয়করদাতারা যোগ দিতে পারবেন না।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "bank_apy_ok"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "apy_root",
+    "label": { "en": "APY eligibility", "hi": "APY पात्रता", "bn": "APY যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "apy_citizen",
+        "label": { "en": "Indian citizen", "hi": "भारतीय नागरिक", "bn": "ভারতীয় নাগরিক" },
+        "field": "is_indian_citizen",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "apy_age_min",
+        "label": { "en": "Age at least 18 years", "hi": "आयु कम से कम 18 वर्ष", "bn": "বয়স অন্তত ১৮ বছর" },
+        "field": "age_years",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "type": "condition",
+        "id": "apy_age_max",
+        "label": { "en": "Age 40 years or below", "hi": "आयु 40 वर्ष या कम", "bn": "বয়স ৪০ বছর বা তার কম" },
+        "field": "age_years",
+        "op": "lte",
+        "value": 40
+      },
+      {
+        "type": "condition",
+        "id": "apy_account",
+        "label": { "en": "Active savings bank or post office account", "hi": "सक्रिय बैंक या पोस्ट ऑफिस बचत खाता", "bn": "সক্রিয় ব্যাংক বা পোস্ট অফিস সেভিংস অ্যাকাউন্ট" },
+        "field": "has_savings_account",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "apy_non_taxpayer",
+        "label": { "en": "Not a current or past income-tax payer", "hi": "वर्तमान या पूर्व आयकरदाता नहीं", "bn": "বর্তমান বা প্রাক্তন আয়করদাতা নন" },
+        "field": "is_income_taxpayer",
+        "op": "eq",
+        "value": false
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "apy_passbook",
+      "label": { "en": "Savings account passbook (for auto-debit)", "hi": "बचत खाता पासबुक (ऑटो-डेबिट हेतु)", "bn": "সেভিংস পাসবুক (অটো-ডেবিটের জন্য)" },
+      "required": true
+    },
+    {
+      "id": "apy_nominee",
+      "label": { "en": "Spouse / nominee details and mobile number", "hi": "जीवनसाथी / नॉमिनी विवरण और मोबाइल नंबर", "bn": "জীবনসঙ্গী / নমিনির তথ্য ও মোবাইল নম্বর" },
+      "required": true
+    }
+  ],
+  "apply_location": {
+    "en": "Apply at your bank branch, post office, or via official e-APY banking portal.",
+    "hi": "बैंक शाखा, पोस्ट ऑफिस या आधिकारिक e-APY पोर्टल से आवेदन करें।",
+    "bn": "ব্যাংক শাখা, পোস্ট অফিস বা সরকারি e-APY পোর্টালে আবেদন করুন।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Pick your guaranteed monthly pension target (₹1,000 to ₹5,000) and debit frequency.",
+        "hi": "अपना मासिक पेंशन लक्ष्य (₹1,000 से ₹5,000) और किस्त अवधि चुनें।",
+        "bn": "আপনার মাসিক পেনশন লক্ষ্য (₹১,০০০ থেকে ₹৫,০০০) ও কিস্তির সময় বেছে নিন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Submit the APY registration form and save your PRAN acknowledgement slip.",
+        "hi": "APY फॉर्म जमा करें और अपनी PRAN रसीद संभाल कर रखें।",
+        "bn": "APY ফর্ম জমা দিন এবং আপনার PRAN রসিদ সংরক্ষণ করুন।"
+      }
+    }
+  ]
+}

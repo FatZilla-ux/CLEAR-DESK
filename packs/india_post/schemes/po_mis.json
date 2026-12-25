@@ -1,0 +1,60 @@
+{
+  "scheme_id": "in_post_mis",
+  "name": {
+    "en": "Post Office Monthly Income Scheme (MIS)",
+    "hi": "पोस्ट ऑफिस मासिक आय योजना (MIS)",
+    "bn": "পোস্ট অফিস মাসিক আয় প্রকল্প (MIS)"
+  },
+  "department": "Department of Posts, Government of India",
+  "state": "All India",
+  "application_url": "https://www.indiapost.gov.in/",
+  "source_url": "https://www.nsiindia.gov.in/",
+  "alternate_source_urls": ["https://www.indiapost.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from India Post & NSI India summaries on 25 Dec 2026. Resident adult (or minor aged 10+ in own name), 5-year tenure with monthly interest payout. Confirm current deposit cap and rate at counter.",
+    "hi": "25 दिसंबर 2026 को इंडिया पोस्ट व NSI इंडिया से सत्यापित। निवासी वयस्क (या 10+ नाबालिग), 5 वर्ष अवधि।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে ইন্ডিয়া পোস্ট ও NSI ইন্ডিয়া থেকে যাচাইকৃত। ভারতীয় প্রাপ্তবয়স্ক (বা ১০+ অপ্রাপ্তবয়স্ক), ৫ বছর মেয়াদ।"
+  },
+  "summary_message_ids": { "likely_eligible": "post_mis_ok" },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "mis_root",
+    "label": { "en": "PO-MIS eligibility", "hi": "PO-MIS पात्रता", "bn": "PO-MIS যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "mis_res",
+        "label": { "en": "Resident Indian", "hi": "भारतीय निवासी", "bn": "ভারতীয় বাসিন্দা" },
+        "field": "is_resident_indian",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "mis_age",
+        "label": { "en": "Age 10 years or above (minor self-account or adult)", "hi": "आयु 10 वर्ष या अधिक", "bn": "বয়স ১০ বছর বা তার বেশি" },
+        "field": "age_years",
+        "op": "gte",
+        "value": 10
+      }
+    ]
+  },
+  "required_documents": [
+    { "id": "mis_kyc", "label": { "en": "ID & address proof + 2 passport photos", "hi": "पहचान व पता प्रमाण + 2 फोटो", "bn": "পরিচয় ও ঠিকানার প্রমাণ + ২টি ছবি" }, "required": true },
+    { "id": "mis_po_sb", "label": { "en": "Post Office Savings Account passbook (recommended for monthly interest credit)", "hi": "डाकघर बचत खाता पासबुक (मासिक ब्याज हेतु)", "bn": "পোস্ট অফিস সেভিংস পাসবুক (মাসিক সুদের জন্য)" }, "required": false }
+  ],
+  "apply_location": {
+    "en": "Visit your nearest post office savings counter.",
+    "hi": "अपने नज़दीकी डाकघर बचत काउंटर पर जाएं।",
+    "bn": "আপনার নিকটবর্তী পোস্ট অফিস সেভিংস কাউন্টারে যান।"
+  },
+  "next_steps": [
+    { "step_number": 1, "instruction": { "en": "Request the MIS form and link your post office savings account for monthly payouts.", "hi": "MIS फॉर्म लें और मासिक ब्याज के लिए बचत खाता लिंक करें।", "bn": "MIS ফর্ম নিন ও মাসিক সুদের জন্য সেভিংস অ্যাকাউন্ট লিঙ্ক করুন।" } },
+    { "step_number": 2, "instruction": { "en": "Deposit your lump sum (multiples of ₹1,000) and keep your passbook.", "hi": "एकमुश्त राशि (₹1,000 के गुणज में) जमा करें और पासबुक सुरक्षित रखें।", "bn": "এককালীন টাকা (₹১,০০০-এর গুণিতক) জমা দিন ও পাসবুক সংরক্ষণ করুন।" } }
+  ]
+}

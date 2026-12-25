@@ -1,0 +1,117 @@
+{
+  "pack_id": "wb_hospital",
+  "title": {
+    "en": "Hospitals & Health Coverage",
+    "hi": "अस्पताल और स्वास्थ्य सुरक्षा योजनाएं",
+    "bn": "হাসপাতাল ও স্বাস্থ্য সুরক্ষা প্রকল্প"
+  },
+  "description": {
+    "en": "Check cashless family hospital cover (Swasthya Sathi), 70+ senior health cover, and safe-delivery assistance (JSY).",
+    "hi": "कैशलेस स्वास्थ्य साथी (₹5 लाख), 70+ आयुष्मान वय वंदना और जननी सुरक्षा योजना (JSY) पात्रता जांचें।",
+    "bn": "স্বাস্থ্য সাথী (₹৫ লক্ষ ক্যাশলেস), ৭০+ আয়ুষ্মান বয় বন্দনা ও জননী সুরক্ষা যোজনা (JSY) যাচাই করুন।"
+  },
+  "state": "West Bengal / All India",
+  "target_group": "hospital_visitors",
+  "supported_languages": ["bn", "hi", "en"],
+  "version": "1.0.0",
+  "last_checked": "2026-12-25",
+  "consent_message_id": "sys_consent",
+  "scheme_files": [
+    "schemes/wb_swasthya_sathi.json",
+    "schemes/in_pmjay_70plus.json",
+    "schemes/in_jsy_wb.json"
+  ],
+  "questions": [
+    {
+      "id": "health_q_wb_resident",
+      "field": "is_wb_resident",
+      "prompt": {
+        "en": "Is your family a permanent resident of West Bengal?",
+        "hi": "क्या आपका परिवार पश्चिम बंगाल का स्थायी निवासी है?",
+        "bn": "আপনার পরিবার কি পশ্চিমবঙ্গের স্থায়ী বাসিন্দা?"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "health_msg_q_wb"
+    },
+    {
+      "id": "health_q_age",
+      "field": "age_years",
+      "prompt": {
+        "en": "What is the patient's or applicant's age in completed years?",
+        "hi": "मरीज़ या आवेदक की पूर्ण वर्षों में आयु कितनी है?",
+        "bn": "রোগী বা আবেদনকারীর পূর্ণ বয়সের বছর কত?"
+      },
+      "help_text": {
+        "en": "Used to check 70+ Ayushman Vay Vandana senior health cover. We will confirm it.",
+        "hi": "70+ आयुष्मान वय वंदना जांचने के लिए। हम आपसे इसकी पुष्टि करवाएंगे।",
+        "bn": "৭০+ আয়ুষ্মান বয় বন্দনা যাচাইয়ের জন্য। আমরা নিশ্চিত করতে বলব।"
+      },
+      "answer_type": "integer",
+      "min_value": 0,
+      "max_value": 115,
+      "unit": "yrs",
+      "requires_confirmation": true,
+      "message_id": "health_msg_q_age"
+    },
+    {
+      "id": "health_q_govt_med_allowance",
+      "field": "gets_govt_medical_allowance",
+      "prompt": {
+        "en": "Does anyone in the family receive a regular government salary medical allowance?",
+        "hi": "क्या परिवार में किसी को सरकारी वेतन के साथ नियमित मेडिकल भत्ता मिलता है?",
+        "bn": "পরিবারে কেউ কি সরকারি বেতনের সঙ্গে নিয়মিত মেডিকেল ভাতা পান?"
+      },
+      "help_text": {
+        "en": "Used to check West Bengal Swasthya Sathi eligibility.",
+        "hi": "पश्चिम बंगाल स्वास्थ्य साथी पात्रता जांचने के लिए।",
+        "bn": "পশ্চিমবঙ্গ স্বাস্থ্য সাথী যাচাইয়ের জন্য।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "health_msg_q_allowance"
+    },
+    {
+      "id": "health_q_cghs_echs",
+      "field": "has_cghs_echs_capf",
+      "prompt": {
+        "en": "Are you currently covered under CGHS, ECHS, or Ayushman CAPF?",
+        "hi": "क्या आप अभी CGHS, ECHS या आयुष्मान CAPF योजना के तहत आते हैं?",
+        "bn": "আপনি কি বর্তমানে CGHS, ECHS বা আয়ুষ্মান CAPF-এর আওতায় আছেন?"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "health_msg_q_cghs",
+      "show_if": [
+        { "field": "age_years", "op": "gte", "value": 70 }
+      ]
+    },
+    {
+      "id": "health_q_pregnant",
+      "field": "is_pregnant_woman",
+      "prompt": {
+        "en": "Is this check for an expectant mother planning delivery at a government or accredited hospital?",
+        "hi": "क्या यह जांच सरकारी या मान्यता प्राप्त अस्पताल में प्रसव की योजना बना रही गर्भवती महिला के लिए है?",
+        "bn": "এই যাচাই কি সরকারি বা অনুমোদিত হাসপাতালে প্রসবের পরিকল্পনাকারী গর্ভবতী মায়ের জন্য?"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "health_msg_q_pregnant"
+    },
+    {
+      "id": "health_q_bpl_sc_st",
+      "field": "is_bpl_or_sc_st",
+      "prompt": {
+        "en": "Does the family belong to BPL, SC, or ST category?",
+        "hi": "क्या परिवार BPL, SC या ST श्रेणी से संबंधित है?",
+        "bn": "পরিবারটি কি BPL, SC বা ST শ্রেণির অন্তর্ভুক্ত?"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "health_msg_q_bpl",
+      "show_if": [
+        { "field": "is_pregnant_woman", "op": "eq", "value": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "scheme_id": "in_post_ssy",
+  "name": {
+    "en": "Sukanya Samriddhi Yojana (SSY — Girl Child Savings)",
+    "hi": "सुकन्या समृद्धि योजना (SSY — बालिका बचत)",
+    "bn": "সুকন্যা সমৃদ্ধি যোজনা (SSY — কন্যাসন্তান সঞ্চয়)"
+  },
+  "department": "Department of Posts / Ministry of Finance, Government of India",
+  "state": "All India",
+  "application_url": "https://www.indiapost.gov.in/",
+  "source_url": "https://www.nsiindia.gov.in/",
+  "alternate_source_urls": ["https://www.indiapost.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from India Post & NSI India summaries on 25 Dec 2026. Open before the girl turns 10 (max 2 girls per family, exception for twins/triplets). Check current quarterly interest rate at the post office counter.",
+    "hi": "25 दिसंबर 2026 को इंडिया पोस्ट व NSI इंडिया से सत्यापित। बालिका के 10 वर्ष होने से पहले खोलें। ताज़ा ब्याज दर काउंटर पर जांचें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে ইন্ডিয়া পোস্ট ও NSI ইন্ডিয়া থেকে যাচাইকৃত। কন্যার বয়স ১০ হওয়ার আগে খুলুন। বর্তমান সুদের হার কাউন্টারে জানুন।"
+  },
+  "summary_message_ids": { "likely_eligible": "post_ssy_ok" },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "ssy_root",
+    "label": { "en": "SSY eligibility", "hi": "SSY पात्रता", "bn": "SSY যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "ssy_res",
+        "label": { "en": "Resident Indian", "hi": "भारतीय निवासी", "bn": "ভারতীয় বাসিন্দা" },
+        "field": "is_resident_indian",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "ssy_girl",
+        "label": { "en": "Account for girl child below age 10", "hi": "10 वर्ष से कम की बालिका हेतु", "bn": "১০ বছরের কম বয়সী কন্যাসন্তান" },
+        "field": "has_girl_child_under_10",
+        "op": "eq",
+        "value": true
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "ssy_birth",
+      "label": { "en": "Girl child's birth certificate", "hi": "बालिका का जन्म प्रमाणपत्र", "bn": "কন্যাসন্তানের জন্ম শংসাপত্র" },
+      "required": true
+    },
+    {
+      "id": "ssy_guardian_id",
+      "label": { "en": "Parent / legal guardian ID & address proof + 2 photos", "hi": "अभिभावक का पहचान व पता प्रमाण + 2 फोटो", "bn": "অভিভাবকের পরিচয় ও ঠিকানার প্রমাণ + ২টি ছবি" },
+      "required": true
+    },
+    {
+      "id": "ssy_deposit",
+      "label": { "en": "Minimum opening deposit (₹250+)", "hi": "न्यूनतम शुरुआती जमा (₹250+)", "bn": "ন্যূনতম প্রাথমিক জমা (₹২৫০+)" },
+      "required": true
+    }
+  ],
+  "apply_location": {
+    "en": "Visit your nearest India Post branch office or authorized bank branch.",
+    "hi": "अपने नज़दीकी डाकघर या अधिकृत बैंक शाखा में जाएं।",
+    "bn": "আপনার নিকটবর্তী পোস্ট অফিস বা অনুমোদিত ব্যাংক শাখায় যান।"
+  },
+  "next_steps": [
+    { "step_number": 1, "instruction": { "en": "Ask for the SSY account opening form at the savings counter.", "hi": "बचत काउंटर से SSY खाता खोलने का फॉर्म लें।", "bn": "সেভিংস কাউন্টার থেকে SSY ফর্ম নিন।" } },
+    { "step_number": 2, "instruction": { "en": "Submit with the girl's birth certificate, guardian KYC, and ₹250+ deposit, then collect the passbook.", "hi": "जन्म प्रमाणपत्र, अभिभावक KYC और ₹250+ जमा कर पासबुक प्राप्त करें।", "bn": "জন্ম শংসাপত্র, অভিভাবকের KYC ও ₹২৫০+ জমা দিয়ে পাসবুক সংগ্রহ করুন।" } }
+  ]
+}

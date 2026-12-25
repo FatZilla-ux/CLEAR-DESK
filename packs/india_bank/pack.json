@@ -1,0 +1,93 @@
+{
+  "pack_id": "india_bank",
+  "title": {
+    "en": "Banks & Financial Benefits",
+    "hi": "बैंक और वित्तीय सुरक्षा योजनाएं",
+    "bn": "ব্যাংক ও আর্থিক সুরক্ষা প্রকল্প"
+  },
+  "description": {
+    "en": "Check zero-balance accounts, ₹2 lakh life & accident cover, and guaranteed pension schemes at any bank branch.",
+    "hi": "किसी भी बैंक शाखा में ज़ीरो-बैलेंस खाता, ₹2 लाख जीवन व दुर्घटना बीमा और गारंटीड पेंशन योजनाएं जांचें।",
+    "bn": "যেকোনো ব্যাংক শাখায় জিরো-ব্যালেন্স অ্যাকাউন্ট, ₹২ লক্ষ জীবন ও দুর্ঘটনা বিমা এবং নিশ্চিত পেনশন প্রকল্প যাচাই করুন।"
+  },
+  "state": "All India",
+  "target_group": "bank_visitors",
+  "supported_languages": ["bn", "hi", "en"],
+  "version": "1.0.0",
+  "last_checked": "2026-12-25",
+  "consent_message_id": "sys_consent",
+  "scheme_files": [
+    "schemes/pmjdy.json",
+    "schemes/pmjjby.json",
+    "schemes/pmsby.json",
+    "schemes/apy.json"
+  ],
+  "questions": [
+    {
+      "id": "bank_q_resident",
+      "field": "is_indian_citizen",
+      "prompt": {
+        "en": "Are you an Indian citizen?",
+        "hi": "क्या आप भारतीय नागरिक हैं?",
+        "bn": "আপনি কি ভারতীয় নাগরিক?"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "bank_msg_q_citizen"
+    },
+    {
+      "id": "bank_q_age",
+      "field": "age_years",
+      "prompt": {
+        "en": "What is your age in completed years?",
+        "hi": "आपकी पूर्ण वर्षों में आयु कितनी है?",
+        "bn": "আপনার পূর্ণ বয়সের বছর কত?"
+      },
+      "help_text": {
+        "en": "We will ask you to confirm this exact age before checking limits.",
+        "hi": "सीमा जांचने से पहले हम आपसे सही आयु की पुष्टि करवाएंगे।",
+        "bn": "সীমা যাচাইয়ের আগে আমরা সঠিক বয়স নিশ্চিত করতে বলব।"
+      },
+      "answer_type": "integer",
+      "min_value": 1,
+      "max_value": 110,
+      "unit": "yrs",
+      "requires_confirmation": true,
+      "message_id": "bank_msg_q_age"
+    },
+    {
+      "id": "bank_q_has_account",
+      "field": "has_savings_account",
+      "prompt": {
+        "en": "Do you already have an active savings bank or post office account?",
+        "hi": "क्या आपका पहले से कोई सक्रिय बचत बैंक या पोस्ट ऑफिस खाता है?",
+        "bn": "আপনার কি ইতিমধ্যে একটি সক্রিয় সেভিংস ব্যাংক বা পোস্ট অফিস অ্যাকাউন্ট আছে?"
+      },
+      "help_text": {
+        "en": "If not, you can start with a zero-balance Jan Dhan (PMJDY) account.",
+        "hi": "नहीं हो तो आप ज़ीरो-बैलेंस जन धन (PMJDY) खाते से शुरू कर सकते हैं।",
+        "bn": "না থাকলে আপনি জিরো-ব্যালেন্স জন ধন (PMJDY) অ্যাকাউন্ট দিয়ে শুরু করতে পারেন।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "bank_msg_q_account"
+    },
+    {
+      "id": "bank_q_taxpayer",
+      "field": "is_income_taxpayer",
+      "prompt": {
+        "en": "Are you (or have you ever been) an income-tax payer?",
+        "hi": "क्या आप आयकरदाता हैं या कभी रहे हैं?",
+        "bn": "আপনি কি আয়করদাতা (বা কখনো ছিলেন)?"
+      },
+      "help_text": {
+        "en": "Used only to check Atal Pension Yojana (APY) eligibility.",
+        "hi": "केवल अटल पेंशन योजना (APY) की पात्रता जांचने के लिए।",
+        "bn": "শুধুমাত্র অটল পেনশন যোজনা (APY) যাচাইয়ের জন্য।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "bank_msg_q_taxpayer"
+    }
+  ]
+}

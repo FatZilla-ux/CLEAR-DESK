@@ -1,0 +1,299 @@
+[
+  {
+    "message_id": "wb_q_domicile",
+    "category": "question",
+    "text": {
+      "en": "Are you a permanent resident of West Bengal?",
+      "hi": "क्या आप पश्चिम बंगाल के स्थायी निवासी हैं?",
+      "bn": "আপনি কি পশ্চিমবঙ্গের স্থায়ী বাসিন্দা?"
+    }
+  },
+  {
+    "message_id": "wb_q_residency_10y",
+    "category": "question",
+    "text": {
+      "en": "Have you or your family lived in West Bengal for at least 10 years in a row?",
+      "hi": "क्या आप या आपका परिवार लगातार कम से कम 10 वर्षों से पश्चिम बंगाल में रह रहा है?",
+      "bn": "আপনি বা আপনার পরিবার কি টানা অন্তত ১০ বছর পশ্চিমবঙ্গে বসবাস করছেন?"
+    }
+  },
+  {
+    "message_id": "wb_q_institution_regular",
+    "category": "question",
+    "text": {
+      "en": "Are you studying in a regular full-time course inside West Bengal?",
+      "hi": "क्या आप पश्चिम बंगाल के अंदर किसी नियमित फुल-टाइम कोर्स में पढ़ रहे हैं?",
+      "bn": "আপনি কি পশ্চিমবঙ্গের কোনো নিয়মিত ফুল-টাইম কোর্সে পড়ছেন?"
+    }
+  },
+  {
+    "message_id": "wb_q_minority_community",
+    "category": "question",
+    "text": {
+      "en": "Do you belong to a notified minority community in West Bengal?",
+      "hi": "क्या आप पश्चिम बंगाल के अधिसूचित अल्पसंख्यक समुदाय से हैं?",
+      "bn": "আপনি কি পশ্চিমবঙ্গের সংখ্যালঘু সম্প্রদায়ের অন্তর্ভুক্ত?"
+    }
+  },
+  {
+    "message_id": "wb_q_social_category",
+    "category": "question",
+    "text": {
+      "en": "Which social category applies to you: General, SC, ST, or OBC?",
+      "hi": "आपकी सामाजिक श्रेणी कौन सी है: सामान्य, SC, ST या OBC?",
+      "bn": "আপনার সামাজিক শ্রেণি কোনটি: সাধারণ, SC, ST না OBC?"
+    }
+  },
+  {
+    "message_id": "wb_q_gender",
+    "category": "question",
+    "text": {
+      "en": "Please select whether you are female, male, or other.",
+      "hi": "कृपया चुनें: महिला, पुरुष या अन्य।",
+      "bn": "অনুগ্রহ করে বেছে নিন: মহিলা, পুরুষ বা অন্যান্য।"
+    }
+  },
+  {
+    "message_id": "wb_q_age_years",
+    "category": "question",
+    "text": {
+      "en": "What is your age in completed years?",
+      "hi": "आपकी पूर्ण वर्षों में आयु कितनी है?",
+      "bn": "আপনার পূর্ণ বয়সের বছর কত?"
+    }
+  },
+  {
+    "message_id": "wb_q_is_unmarried",
+    "category": "question",
+    "text": {
+      "en": "Are you currently unmarried?",
+      "hi": "क्या आप अभी अविवाहित हैं?",
+      "bn": "আপনি কি বর্তমানে অবিবাহিতা?"
+    }
+  },
+  {
+    "message_id": "wb_q_other_govt_scholarship",
+    "category": "question",
+    "text": {
+      "en": "Are you already receiving any other government scholarship for this same course?",
+      "hi": "क्या आपको इसी कोर्स के लिए कोई अन्य सरकारी छात्रवृत्ति मिल रही है?",
+      "bn": "আপনি কি এই একই কোর্সের জন্য অন্য কোনো সরকারি বৃত্তি পাচ্ছেন?"
+    }
+  },
+  {
+    "message_id": "wb_q_course_level",
+    "category": "question",
+    "text": {
+      "en": "Which course level are you currently enrolled in? Please choose an option.",
+      "hi": "आप अभी किस स्तर के कोर्स में पढ़ रहे हैं? कृपया एक विकल्प चुनें।",
+      "bn": "আপনি বর্তমানে কোন স্তরের কোর্সে পড়ছেন? অনুগ্রহ করে একটি বিকল্প বেছে নিন।"
+    }
+  },
+  {
+    "message_id": "wb_q_last_exam_percentage",
+    "category": "question",
+    "text": {
+      "en": "What was your percentage in the last qualifying exam?",
+      "hi": "पिछली योग्यता परीक्षा में आपका प्रतिशत कितना था?",
+      "bn": "গত যোগ্যতা নির্ণায়ক পরীক্ষায় আপনার শতকরা নম্বর কত ছিল?"
+    }
+  },
+  {
+    "message_id": "wb_q_annual_family_income_inr",
+    "category": "question",
+    "text": {
+      "en": "What is your family's total yearly income in rupees?",
+      "hi": "आपके परिवार की कुल वार्षिक आय कितने रुपये है?",
+      "bn": "আপনার পরিবারের মোট বার্ষিক আয় কত টাকা?"
+    }
+  },
+  {
+    "message_id": "wb_q_has_year_gap",
+    "category": "question",
+    "text": {
+      "en": "Was there a gap year between passing your last exam and joining this course?",
+      "hi": "क्या पिछली परीक्षा पास करने और इस कोर्स में प्रवेश लेने के बीच कोई गैप वर्ष था?",
+      "bn": "গত পরীক্ষা পাস করার পর এই কোর্সে ভর্তির মধ্যে কি কোনো গ্যাপ ইয়ার ছিল?"
+    }
+  },
+  {
+    "message_id": "wb_svmcm_likely_eligible",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for the Swami Vivekananda Merit-cum-Means Scholarship. Check the official SVMCM portal and prepare your documents.",
+      "hi": "आप स्वामी विवेकानंद मेरिट-कम-मीन्स छात्रवृत्ति के लिए पात्र दिख रहे हैं। आधिकारिक SVMCM पोर्टल देखें और दस्तावेज़ तैयार रखें।",
+      "bn": "আপনি স্বামী বিবেকানন্দ মেরিট-কাম-মিনস বৃত্তির জন্য যোগ্য বলে মনে হচ্ছে। সরকারি SVMCM পোর্টাল দেখুন ও নথিপত্র প্রস্তুত রাখুন।"
+    }
+  },
+  {
+    "message_id": "wb_svmcm_needs_info",
+    "category": "result",
+    "text": {
+      "en": "More information is needed to check your SVMCM eligibility.",
+      "hi": "आपकी SVMCM पात्रता जांचने के लिए और जानकारी चाहिए।",
+      "bn": "আপনার SVMCM যোগ্যতা যাচাই করতে আরও তথ্য প্রয়োজন।"
+    }
+  },
+  {
+    "message_id": "wb_svmcm_does_not_match",
+    "category": "result",
+    "text": {
+      "en": "You do not appear to match the rules for the general SVMCM portal. Check the evidence list for details.",
+      "hi": "आप सामान्य SVMCM पोर्टल की शर्तों से मेल नहीं खाते दिखते हैं। विवरण के लिए प्रमाण सूची देखें।",
+      "bn": "সাধারণ SVMCM পোর্টালের শর্তগুলি মিলছে না বলে মনে হচ্ছে। বিস্তারিত জানতে প্রমাণ তালিকা দেখুন।"
+    }
+  },
+  {
+    "message_id": "wb_svmcm_not_verified",
+    "category": "result",
+    "text": {
+      "en": "SVMCM rules could not be verified right now. Please check the official portal or help desk.",
+      "hi": "SVMCM नियम अभी सत्यापित नहीं हो सके। कृपया आधिकारिक पोर्टल या सहायता डेस्क देखें।",
+      "bn": "SVMCM-এর নিয়ম এখন যাচাই করা যায়নি। সরকারি পোর্টাল বা হেল্প ডেস্কে যোগাযোগ করুন।"
+    }
+  },
+  {
+    "message_id": "wb_aikyashree_likely_eligible",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for Aikyashree SVMCM for minority students through the WBMDFC portal.",
+      "hi": "आप WBMDFC पोर्टल पर अल्पसंख्यक छात्रों के लिए ऐक्यश्री SVMCM हेतु पात्र दिख रहे हैं।",
+      "bn": "আপনি WBMDFC পোর্টালে সংখ্যালঘু ছাত্রছাত্রীদের ঐক্যশ্রী SVMCM বৃত্তির জন্য যোগ্য বলে মনে হচ্ছে।"
+    }
+  },
+  {
+    "message_id": "wb_aikyashree_needs_info",
+    "category": "result",
+    "text": {
+      "en": "More information is needed to check Aikyashree SVMCM eligibility.",
+      "hi": "ऐक्यश्री SVMCM जांच के लिए और जानकारी चाहिए।",
+      "bn": "ঐক্যশ্রী SVMCM যাচাইয়ের জন্য আরও তথ্য প্রয়োজন।"
+    }
+  },
+  {
+    "message_id": "wb_aikyashree_does_not_match",
+    "category": "result",
+    "text": {
+      "en": "You do not appear to match Aikyashree SVMCM eligibility rules.",
+      "hi": "आप ऐक्यश्री SVMCM की शर्तों से मेल नहीं खाते दिखते हैं।",
+      "bn": "আপনি ঐক্যশ্রী SVMCM-এর শর্তের সঙ্গে মিলছেন না বলে মনে হচ্ছে।"
+    }
+  },
+  {
+    "message_id": "wb_aikyashree_not_verified",
+    "category": "result",
+    "text": {
+      "en": "Aikyashree rules could not be verified right now. Please check wbmdfcscholarship.in.",
+      "hi": "ऐक्यश्री नियम अभी सत्यापित नहीं हो सके। कृपया wbmdfcscholarship.in देखें।",
+      "bn": "ঐক্যশ্রী নিয়ম এখন যাচাই করা যায়নি। অনুগ্রহ করে wbmdfcscholarship.in দেখুন।"
+    }
+  },
+  {
+    "message_id": "wb_kanyashree_likely_eligible",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for the Kanyashree K2 one-time grant of 25,000 rupees. Apply through your school or college before turning 19.",
+      "hi": "आप कन्याश्री K2 के 25,000 रुपये एकमुश्त अनुदान के लिए पात्र दिख रही हैं। 19 वर्ष से पहले स्कूल या कॉलेज से आवेदन करें।",
+      "bn": "আপনি কন্যাশ্রী K2-এর ২৫,০০০ টাকা এককালীন অনুদানের জন্য যোগ্য বলে মনে হচ্ছে। ১৯ বছর হওয়ার আগেই স্কুল বা কলেজ থেকে আবেদন করুন।"
+    }
+  },
+  {
+    "message_id": "wb_kanyashree_needs_info",
+    "category": "result",
+    "text": {
+      "en": "More information is needed to check Kanyashree K2 eligibility.",
+      "hi": "कन्याश्री K2 जांच के लिए और जानकारी चाहिए।",
+      "bn": "কন্যাশ্রী K2 যাচাইয়ের জন্য আরও তথ্য প্রয়োজন।"
+    }
+  },
+  {
+    "message_id": "wb_kanyashree_does_not_match",
+    "category": "result",
+    "text": {
+      "en": "You do not appear to match Kanyashree K2 eligibility rules.",
+      "hi": "आप कन्याश्री K2 की शर्तों से मेल नहीं खाती दिखती हैं।",
+      "bn": "আপনি কন্যাশ্রী K2-এর শর্তের সঙ্গে মিলছেন না বলে মনে হচ্ছে।"
+    }
+  },
+  {
+    "message_id": "wb_kanyashree_not_verified",
+    "category": "result",
+    "text": {
+      "en": "Kanyashree K2 rules could not be verified right now. Check wbkanyashree.gov.in.",
+      "hi": "कन्याश्री K2 नियम सत्यापित नहीं हो सके। wbkanyashree.gov.in देखें।",
+      "bn": "কন্যাশ্রী K2 নিয়ম যাচাই করা যায়নি। wbkanyashree.gov.in দেখুন।"
+    }
+  },
+  {
+    "message_id": "wb_oasis_likely_eligible",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for the Oasis Post-Matric Scholarship. Keep your caste and income certificates ready.",
+      "hi": "आप ओएसिस पोस्ट-मैट्रिक छात्रवृत्ति के लिए पात्र दिख रहे हैं। जाति और आय प्रमाणपत्र तैयार रखें।",
+      "bn": "আপনি ওএসিস পোস্ট-ম্যাট্রিক বৃত্তির জন্য যোগ্য বলে মনে হচ্ছে। জাতিগত ও আয়ের শংসাপত্র প্রস্তুত রাখুন।"
+    }
+  },
+  {
+    "message_id": "wb_oasis_needs_info",
+    "category": "result",
+    "text": {
+      "en": "More information is needed to check Oasis eligibility.",
+      "hi": "ओएसिस जांच के लिए और जानकारी चाहिए।",
+      "bn": "ওএসিস যাচাইয়ের জন্য আরও তথ্য প্রয়োজন।"
+    }
+  },
+  {
+    "message_id": "wb_oasis_does_not_match",
+    "category": "result",
+    "text": {
+      "en": "You do not appear to match Oasis Post-Matric eligibility rules.",
+      "hi": "आप ओएसिस पोस्ट-मैट्रिक की शर्तों से मेल नहीं खाते दिखते हैं।",
+      "bn": "আপনি ওএসিস পোস্ট-ম্যাট্রিকের শর্তের সঙ্গে মিলছেন না বলে মনে হচ্ছে।"
+    }
+  },
+  {
+    "message_id": "wb_oasis_not_verified",
+    "category": "result",
+    "text": {
+      "en": "Oasis rules could not be verified right now. Please check oasis.gov.in.",
+      "hi": "ओएसिस नियम सत्यापित नहीं हो सके। कृपया oasis.gov.in देखें।",
+      "bn": "ওএসিস নিয়ম যাচাই করা যায়নি। অনুগ্রহ করে oasis.gov.in দেখুন।"
+    }
+  },
+  {
+    "message_id": "wb_wbscc_likely_eligible",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for the West Bengal Student Credit Card education loan up to 10 lakh rupees at 4 percent simple interest.",
+      "hi": "आप 4 प्रतिशत सरल ब्याज पर 10 लाख रुपये तक के पश्चिम बंगाल स्टूडेंट क्रेडिट कार्ड ऋण के लिए पात्र दिख रहे हैं।",
+      "bn": "আপনি ৪ শতাংশ সরল সুদে ১০ লক্ষ টাকা পর্যন্ত পশ্চিমবঙ্গ স্টুডেন্ট ক্রেডিট কার্ড শিক্ষা ঋণের জন্য যোগ্য বলে মনে হচ্ছে।"
+    }
+  },
+  {
+    "message_id": "wb_wbscc_needs_info",
+    "category": "result",
+    "text": {
+      "en": "More information is needed to check Student Credit Card eligibility.",
+      "hi": "स्टूडेंट क्रेडिट कार्ड जांच के लिए और जानकारी चाहिए।",
+      "bn": "স্টুডেন্ট ক্রেডিট কার্ড যাচাইয়ের জন্য আরও তথ্য প্রয়োজন।"
+    }
+  },
+  {
+    "message_id": "wb_wbscc_does_not_match",
+    "category": "result",
+    "text": {
+      "en": "You do not appear to match West Bengal Student Credit Card eligibility rules.",
+      "hi": "आप पश्चिम बंगाल स्टूडेंट क्रेडिट कार्ड की शर्तों से मेल नहीं खाते दिखते हैं।",
+      "bn": "আপনি পশ্চিমবঙ্গ স্টুডেন্ট ক্রেডিট কার্ডের শর্তের সঙ্গে মিলছেন না বলে মনে হচ্ছে।"
+    }
+  },
+  {
+    "message_id": "wb_wbscc_not_verified",
+    "category": "result",
+    "text": {
+      "en": "Student Credit Card rules could not be verified right now. Check wbscc.wb.gov.in.",
+      "hi": "स्टूडेंट क्रेडिट कार्ड नियम सत्यापित नहीं हो सके। wbscc.wb.gov.in देखें।",
+      "bn": "স্টুডেন্ট ক্রেডিট কার্ডের নিয়ম যাচাই করা যায়নি। wbscc.wb.gov.in দেখুন।"
+    }
+  }
+]

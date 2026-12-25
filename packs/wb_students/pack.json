@@ -1,0 +1,363 @@
+{
+  "pack_id": "wb_students",
+  "title": {
+    "en": "West Bengal Student Schemes",
+    "hi": "पश्चिम बंगाल छात्र योजनाएं",
+    "bn": "পশ্চিমবঙ্গ ছাত্র প্রকল্পসমূহ"
+  },
+  "description": {
+    "en": "Check eligibility across 5 verified West Bengal scholarships and education loan schemes in one guided flow.",
+    "hi": "एक ही सरल प्रक्रिया में पश्चिम बंगाल की 5 सत्यापित छात्रवृत्ति और शिक्षा ऋण योजनाओं की पात्रता जांचें।",
+    "bn": "একই সহজ প্রক্রিয়ায় পশ্চিমবঙ্গের ৫টি যাচাইকৃত বৃত্তি ও শিক্ষা ঋণ প্রকল্পের যোগ্যতা যাচাই করুন।"
+  },
+  "state": "West Bengal",
+  "target_group": "students",
+  "supported_languages": ["bn", "hi", "en"],
+  "version": "0.2.0",
+  "last_checked": "2026-12-25",
+  "consent_message_id": "sys_consent",
+  "scheme_files": [
+    "schemes/wb_svmcm.json",
+    "schemes/wb_aikyashree_svmcm.json",
+    "schemes/wb_kanyashree_k2.json",
+    "schemes/wb_oasis.json",
+    "schemes/wb_student_credit_card.json"
+  ],
+  "questions": [
+    {
+      "id": "q_wb_domicile",
+      "field": "is_wb_domicile",
+      "prompt": {
+        "en": "Are you a permanent resident of West Bengal?",
+        "hi": "क्या आप पश्चिम बंगाल के स्थायी निवासी हैं?",
+        "bn": "আপনি কি পশ্চিমবঙ্গের স্থায়ী বাসিন্দা?"
+      },
+      "help_text": {
+        "en": "Choose Yes if your family permanently lives in West Bengal.",
+        "hi": "यदि आपका परिवार स्थायी रूप से पश्चिम बंगाल में रहता है तो हां चुनें।",
+        "bn": "আপনার পরিবার স্থায়ীভাবে পশ্চিমবঙ্গে বসবাস করলে হ্যাঁ বেছে নিন।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "wb_q_domicile"
+    },
+    {
+      "id": "q_wb_residency_10y",
+      "field": "wb_residency_10_years",
+      "prompt": {
+        "en": "Have you or your family lived in West Bengal for at least 10 years in a row?",
+        "hi": "क्या आप या आपका परिवार लगातार कम से कम 10 वर्षों से पश्चिम बंगाल में रह रहा है?",
+        "bn": "আপনি বা আপনার পরিবার কি টানা অন্তত ১০ বছর পশ্চিমবঙ্গে বসবাস করছেন?"
+      },
+      "help_text": {
+        "en": "Used to check the West Bengal Student Credit Card (up to ₹10 lakh education loan).",
+        "hi": "पश्चिम बंगाल स्टूडेंट क्रेडिट कार्ड (₹10 लाख तक शिक्षा ऋण) जांचने के लिए।",
+        "bn": "পশ্চিমবঙ্গ স্টুডেন্ট ক্রেডিট কার্ড (₹১০ লক্ষ পর্যন্ত শিক্ষা ঋণ) যাচাইয়ের জন্য।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "wb_q_residency_10y",
+      "show_if": [
+        {
+          "field": "is_wb_domicile",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "q_wb_institution_regular",
+      "field": "studying_in_wb_regular_course",
+      "prompt": {
+        "en": "Are you studying in a regular (full-time) course at a school, college, or university inside West Bengal?",
+        "hi": "क्या आप पश्चिम बंगाल के किसी स्कूल, कॉलेज या विश्वविद्यालय में नियमित (फुल-टाइम) कोर्स में पढ़ रहे हैं?",
+        "bn": "আপনি কি পশ্চিমবঙ্গের কোনো স্কুল, কলেজ বা বিশ্ববিদ্যালয়ে নিয়মিত (ফুল-টাইম) কোর্সে পড়ছেন?"
+      },
+      "help_text": {
+        "en": "Distance or open-university courses are usually not eligible for scholarships.",
+        "hi": "डिस्टेंस या ओपन यूनिवर्सिटी कोर्स आमतौर पर छात्रवृत्ति के लिए पात्र नहीं होते।",
+        "bn": "ডিস্ট্যান্স বা ওপেন ইউনিভার্সিটির কোর্স সাধারণত বৃত্তির জন্য যোগ্য নয়।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "wb_q_institution_regular"
+    },
+    {
+      "id": "q_minority_community",
+      "field": "is_minority_community",
+      "prompt": {
+        "en": "Do you belong to a notified minority community in West Bengal (Muslim, Christian, Buddhist, Sikh, Jain, or Parsi)?",
+        "hi": "क्या आप पश्चिम बंगाल के अधिसूचित अल्पसंख्यक समुदाय (मुस्लिम, ईसाई, बौद्ध, सिख, जैन या पारसी) से हैं?",
+        "bn": "আপনি কি পশ্চিমবঙ্গের সংখ্যালঘু সম্প্রদায়ের (মুসলিম, খ্রিস্টান, বৌদ্ধ, শিখ, জৈন বা পার্সি) অন্তর্ভুক্ত?"
+      },
+      "help_text": {
+        "en": "Helps route you between general SVMCM and Aikyashree (WBMDFC SVMCM).",
+        "hi": "सामान्य SVMCM और ऐक्यश्री (WBMDFC SVMCM) के बीच सही पोर्टल चुनने में मदद करता है।",
+        "bn": "সাধারণ SVMCM এবং ঐক্যশ্রী (WBMDFC SVMCM)-এর মধ্যে সঠিক পোর্টাল বেছে নিতে সাহায্য করে।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "wb_q_minority_community"
+    },
+    {
+      "id": "q_social_category",
+      "field": "social_category",
+      "prompt": {
+        "en": "Which social category applies to you?",
+        "hi": "आपकी सामाजिक श्रेणी कौन सी है?",
+        "bn": "আপনি কোন সামাজিক শ্রেণির অন্তর্ভুক্ত?"
+      },
+      "help_text": {
+        "en": "Used only to check Oasis SC/ST/OBC Post-Matric Scholarship.",
+        "hi": "केवल ओएसिस SC/ST/OBC पोस्ट-मैट्रिक छात्रवृत्ति जांचने के लिए।",
+        "bn": "শুধুমাত্র ওএসিস SC/ST/OBC পোস্ট-ম্যাট্রিক বৃত্তি যাচাইয়ের জন্য।"
+      },
+      "answer_type": "choice",
+      "requires_confirmation": false,
+      "message_id": "wb_q_social_category",
+      "choices": [
+        {
+          "value": "general",
+          "label": { "en": "General", "hi": "सामान्य (General)", "bn": "সাধারণ (General)" }
+        },
+        {
+          "value": "sc",
+          "label": { "en": "Scheduled Caste (SC)", "hi": "अनुसूचित जाति (SC)", "bn": "তফসিলি জাতি (SC)" }
+        },
+        {
+          "value": "st",
+          "label": { "en": "Scheduled Tribe (ST)", "hi": "अनुसूचित जनजाति (ST)", "bn": "তফসিলি উপজাতি (ST)" }
+        },
+        {
+          "value": "obc",
+          "label": { "en": "Other Backward Class (OBC)", "hi": "अन्य पिछड़ा वर्ग (OBC)", "bn": "অন্যান্য অনগ্রসর শ্রেণি (OBC)" }
+        }
+      ]
+    },
+    {
+      "id": "q_gender",
+      "field": "gender",
+      "prompt": {
+        "en": "Which option describes you?",
+        "hi": "आपका लिंग क्या है?",
+        "bn": "আপনার লিঙ্গ কোনটি?"
+      },
+      "help_text": {
+        "en": "Used to check Kanyashree K2 eligibility.",
+        "hi": "कन्याश्री K2 पात्रता जांचने के लिए।",
+        "bn": "কন্যাশ্রী K2 যোগ্যতা যাচাইয়ের জন্য।"
+      },
+      "answer_type": "choice",
+      "requires_confirmation": false,
+      "message_id": "wb_q_gender",
+      "choices": [
+        { "value": "female", "label": { "en": "Female", "hi": "महिला / छात्रा", "bn": "মহিলা / ছাত্রী" } },
+        { "value": "male", "label": { "en": "Male", "hi": "पुरुष / छात्र", "bn": "পুরুষ / ছাত্র" } },
+        { "value": "other", "label": { "en": "Other", "hi": "अन्य", "bn": "অন্যান্য" } }
+      ]
+    },
+    {
+      "id": "q_age_years",
+      "field": "age_years",
+      "prompt": {
+        "en": "What is your age in completed years?",
+        "hi": "आपकी पूर्ण वर्षों में आयु कितनी है?",
+        "bn": "আপনার পূর্ণ বয়সের বছর কত?"
+      },
+      "help_text": {
+        "en": "Used for Kanyashree K2 (18 to under 19) and Student Credit Card (40 or below). We will ask you to confirm it.",
+        "hi": "कन्याश्री K2 (18 से 19 से कम) और स्टूडेंट क्रेडिट कार्ड (40 या कम) के लिए। हम आपसे इसकी पुष्टि करवाएंगे।",
+        "bn": "কন্যাশ্রী K2 (১৮ থেকে ১৯-এর কম) ও স্টুডেন্ট ক্রেডিট কার্ড (৪০ বা তার কম)-এর জন্য। আমরা আপনাকে নিশ্চিত করতে বলব।"
+      },
+      "answer_type": "integer",
+      "min_value": 10,
+      "max_value": 60,
+      "unit": "yrs",
+      "requires_confirmation": true,
+      "message_id": "wb_q_age_years"
+    },
+    {
+      "id": "q_is_unmarried",
+      "field": "is_unmarried",
+      "prompt": {
+        "en": "Are you currently unmarried?",
+        "hi": "क्या आप अभी अविवाहित हैं?",
+        "bn": "আপনি কি বর্তমানে অবিবাহিতা?"
+      },
+      "help_text": {
+        "en": "Required specifically to check Kanyashree Prakalpa K2.",
+        "hi": "केवल कन्याश्री प्रकल्प K2 जांचने के लिए आवश्यक।",
+        "bn": "শুধুমাত্র কন্যাশ্রী প্রকল্প K2 যাচাইয়ের জন্য প্রয়োজন।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "wb_q_is_unmarried",
+      "show_if": [
+        {
+          "field": "gender",
+          "op": "eq",
+          "value": "female"
+        }
+      ]
+    },
+    {
+      "id": "q_other_govt_scholarship",
+      "field": "receives_other_govt_scholarship",
+      "prompt": {
+        "en": "Are you already receiving any other central or state government scholarship or stipend for this same course?",
+        "hi": "क्या आपको इसी कोर्स के लिए कोई अन्य केंद्र या राज्य सरकार की छात्रवृत्ति या वजीफा पहले से मिल रहा है?",
+        "bn": "আপনি কি এই একই কোর্সের জন্য অন্য কোনো কেন্দ্রীয় বা রাজ্য সরকারি বৃত্তি বা স্টাইপেন্ড পাচ্ছেন?"
+      },
+      "help_text": {
+        "en": "One-time grants or college fee waivers do not count as another scholarship.",
+        "hi": "एकमुश्त अनुदान या फीस माफी को दूसरी छात्रवृत्ति नहीं माना जाता।",
+        "bn": "এককালীন অনুদান বা ফি মকুবকে অন্য বৃত্তি হিসেবে ধরা হয় না।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "wb_q_other_govt_scholarship"
+    },
+    {
+      "id": "q_course_level",
+      "field": "course_level",
+      "prompt": {
+        "en": "Which course level are you currently enrolled in?",
+        "hi": "आप अभी किस स्तर के कोर्स में पढ़ रहे हैं?",
+        "bn": "আপনি বর্তমানে কোন স্তরের কোর্সে ভর্তি আছেন?"
+      },
+      "answer_type": "choice",
+      "requires_confirmation": false,
+      "message_id": "wb_q_course_level",
+      "choices": [
+        {
+          "value": "hs",
+          "label": {
+            "en": "Class 11 or 12 (Higher Secondary)",
+            "hi": "कक्षा 11 या 12 (उच्च माध्यमिक)",
+            "bn": "একাদশ বা দ্বাদশ শ্রেণি (উচ্চ মাধ্যমিক)"
+          }
+        },
+        {
+          "value": "ug",
+          "label": {
+            "en": "Undergraduate — General / Science / Medical",
+            "hi": "स्नातक — सामान्य / विज्ञान / मेडिकल",
+            "bn": "স্নাতক — সাধারণ / বিজ্ঞান / মেডিকেল"
+          }
+        },
+        {
+          "value": "ug_engineering",
+          "label": {
+            "en": "Undergraduate — Engineering / B.Tech.",
+            "hi": "स्नातक — इंजीनियरिंग / B.Tech.",
+            "bn": "স্নাতক — ইঞ্জিনিয়ারিং / B.Tech."
+          }
+        },
+        {
+          "value": "diploma",
+          "label": {
+            "en": "Diploma / Polytechnic",
+            "hi": "डिप्लोमा / पॉलिटेक्निक",
+            "bn": "ডিপ্লোমা / পলিটেকনিক"
+          }
+        },
+        {
+          "value": "pg_general",
+          "label": {
+            "en": "Postgraduate — General (Arts, Commerce, B.Ed.)",
+            "hi": "स्नातकोत्तर — सामान्य (कला, वाणिज्य, B.Ed.)",
+            "bn": "স্নাতকোত্তর — সাধারণ (কলা, বাণিজ্য, B.Ed.)"
+          }
+        },
+        {
+          "value": "pg_technical",
+          "label": {
+            "en": "Postgraduate — Science / Engineering / Pharmacy",
+            "hi": "स्नातकोत्तर — विज्ञान / इंजीनियरिंग / फार्मेसी",
+            "bn": "স্নাতকোত্তর — বিজ্ঞান / ইঞ্জিনিয়ারিং / ফার্মেসি"
+          }
+        },
+        {
+          "value": "pg_kanyashree_k3",
+          "label": {
+            "en": "Postgraduate — Kanyashree (K2/K3) recipient",
+            "hi": "स्नातकोत्तर — कन्याश्री (K2/K3) लाभार्थी",
+            "bn": "স্নাতকোত্তর — কন্যাশ্রী (K2/K3) প্রাপক"
+          }
+        },
+        {
+          "value": "phd",
+          "label": {
+            "en": "M.Phil. / Ph.D.",
+            "hi": "एम.फिल. / पीएच.डी.",
+            "bn": "এম.ফিল. / পিএইচ.ডি."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q_last_exam_percentage",
+      "field": "last_exam_percentage",
+      "prompt": {
+        "en": "What was your percentage in the last qualifying exam?",
+        "hi": "पिछली योग्यता परीक्षा में आपका प्रतिशत कितना था?",
+        "bn": "গত যোগ্যতা নির্ণায়ক পরীক্ষায় আপনার শতকরা নম্বর কত ছিল?"
+      },
+      "help_text": {
+        "en": "Enter a number from 0 to 100 (for example, 62.5). We will ask you to confirm it.",
+        "hi": "0 से 100 के बीच संख्या दर्ज करें (जैसे 62.5)। हम आपसे इसकी पुष्टि करवाएंगे।",
+        "bn": "০ থেকে ১০০-এর মধ্যে একটি সংখ্যা লিখুন (যেমন ৬২.৫)। আমরা আপনাকে এটি নিশ্চিত করতে বলব।"
+      },
+      "answer_type": "number",
+      "min_value": 0,
+      "max_value": 100,
+      "unit": "%",
+      "requires_confirmation": true,
+      "message_id": "wb_q_last_exam_percentage"
+    },
+    {
+      "id": "q_annual_family_income_inr",
+      "field": "annual_family_income_inr",
+      "prompt": {
+        "en": "What is your family's total yearly income in rupees?",
+        "hi": "आपके परिवार की कुल वार्षिक आय (रुपये में) कितनी है?",
+        "bn": "আপনার পরিবারের মোট বার্ষিক আয় কত টাকা?"
+      },
+      "help_text": {
+        "en": "Include income from all sources. We will ask you to confirm the exact amount.",
+        "hi": "सभी स्रोतों से आय शामिल करें। हम आपसे सटीक राशि की पुष्टि करवाएंगे।",
+        "bn": "সমস্ত উৎসের আয় যোগ করুন। আমরা আপনাকে সঠিক পরিমাণটি নিশ্চিত করতে বলব।"
+      },
+      "answer_type": "integer",
+      "min_value": 0,
+      "max_value": 100000000,
+      "unit": "INR",
+      "requires_confirmation": true,
+      "message_id": "wb_q_annual_family_income_inr",
+      "show_if": [
+        {
+          "field": "course_level",
+          "op": "neq",
+          "value": "pg_kanyashree_k3"
+        }
+      ]
+    },
+    {
+      "id": "q_has_year_gap",
+      "field": "has_year_gap",
+      "prompt": {
+        "en": "Was there a gap year between passing your last exam and joining this course?",
+        "hi": "क्या पिछली परीक्षा पास करने और इस कोर्स में प्रवेश लेने के बीच कोई गैप वर्ष था?",
+        "bn": "গত পরীক্ষা পাস করার পর এই কোর্সে ভর্তির মধ্যে কি কোনো গ্যাপ ইয়ার (বছরের বিরতি) ছিল?"
+      },
+      "help_text": {
+        "en": "If yes, we will add the Year Gap Certificate to your document checklist.",
+        "hi": "यदि हां, तो आपकी दस्तावेज़ सूची में गैप वर्ष प्रमाणपत्र जुड़ जाएगा।",
+        "bn": "হ্যাঁ হলে আপনার নথিপত্রের তালিকায় ইয়ার গ্যাপ সার্টিফিকেট যুক্ত হবে।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "wb_q_has_year_gap"
+    }
+  ]
+}

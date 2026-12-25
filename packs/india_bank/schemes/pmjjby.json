@@ -1,0 +1,92 @@
+{
+  "scheme_id": "in_pmjjby",
+  "name": {
+    "en": "PMJJBY (₹2 Lakh Life Insurance · ₹436/yr)",
+    "hi": "PMJJBY (₹2 लाख जीवन बीमा · ₹436/वर्ष)",
+    "bn": "PMJJBY (₹২ লক্ষ জীবন বিমা · ₹৪৩৬/বছর)"
+  },
+  "department": "Department of Financial Services, Ministry of Finance",
+  "state": "All India",
+  "application_url": "https://www.jansuraksha.in/",
+  "source_url": "https://www.jansuraksha.in/",
+  "alternate_source_urls": ["https://www.myscheme.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from jansuraksha.in and myScheme on 25 Dec 2026. Age 18–50 to join; ₹436/year auto-debit covers ₹2 lakh on death from any cause (subject to standard lien period).",
+    "hi": "25 दिसंबर 2026 को jansuraksha.in से सत्यापित। जुड़ने की आयु 18–50 वर्ष; ₹436/वर्ष ऑटो-डेबिट।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে jansuraksha.in থেকে যাচাইকৃত। যোগ দেওয়ার বয়স ১৮–৫০ বছর; বছরে ₹৪৩৬ অটো-ডেবিট।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "bank_pmjjby_ok"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "pmjjby_root",
+    "label": { "en": "PMJJBY eligibility", "hi": "PMJJBY पात्रता", "bn": "PMJJBY যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "pmjjby_age_min",
+        "label": { "en": "Age at least 18 years", "hi": "आयु कम से कम 18 वर्ष", "bn": "বয়স অন্তত ১৮ বছর" },
+        "field": "age_years",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "type": "condition",
+        "id": "pmjjby_age_max",
+        "label": { "en": "Age 50 years or below", "hi": "आयु 50 वर्ष या कम", "bn": "বয়স ৫০ বছর বা তার কম" },
+        "field": "age_years",
+        "op": "lte",
+        "value": 50
+      },
+      {
+        "type": "condition",
+        "id": "pmjjby_account",
+        "label": { "en": "Active savings bank or post office account", "hi": "सक्रिय बैंक या पोस्ट ऑफिस बचत खाता", "bn": "সক্রিয় ব্যাংক বা পোস্ট অফিস সেভিংস অ্যাকাউন্ট" },
+        "field": "has_savings_account",
+        "op": "eq",
+        "value": true
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "pmjjby_passbook",
+      "label": { "en": "Savings account passbook / account details", "hi": "बचत खाता पासबुक / खाता विवरण", "bn": "সেভিংস অ্যাকাউন্ট পাসবুক / বিবরণ" },
+      "required": true
+    },
+    {
+      "id": "pmjjby_nominee",
+      "label": { "en": "Nominee name, relationship, and age", "hi": "नॉमिनी का नाम, रिश्ता और आयु", "bn": "নমিনির নাম, সম্পর্ক ও বয়স" },
+      "required": true
+    }
+  ],
+  "apply_location": {
+    "en": "Enroll at your bank/post office branch counter or via official net/mobile banking.",
+    "hi": "अपने बैंक/पोस्ट ऑफिस शाखा काउंटर या मोबाइल/नेट बैंकिंग से जुड़ें।",
+    "bn": "আপনার ব্যাংক/পোস্ট অফিস শাখা বা মোবাইল/নেট ব্যাংকিংয়ে নথিভুক্ত হন।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Ask for the PMJJBY consent-cum-declaration auto-debit form.",
+        "hi": "PMJJBY सहमति-सह-घोषणा ऑटो-डेबिट फॉर्म मांगें।",
+        "bn": "PMJJBY সম্মতি ও অটো-ডেবিট ফর্ম নিন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Fill nominee details and keep ₹436+ balance for yearly renewal.",
+        "hi": "नॉमिनी का विवरण भरें और वार्षिक नवीनीकरण के लिए खाते में ₹436+ रखें।",
+        "bn": "নমিনির তথ্য পূরণ করুন এবং বার্ষিক নবায়নের জন্য অ্যাকাউন্টে ₹৪৩৬+ রাখুন।"
+      }
+    }
+  ]
+}

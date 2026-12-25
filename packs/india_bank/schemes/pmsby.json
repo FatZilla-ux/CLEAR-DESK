@@ -1,0 +1,92 @@
+{
+  "scheme_id": "in_pmsby",
+  "name": {
+    "en": "PMSBY (₹2 Lakh Accident Cover · ₹20/yr)",
+    "hi": "PMSBY (₹2 लाख दुर्घटना बीमा · ₹20/वर्ष)",
+    "bn": "PMSBY (₹২ লক্ষ দুর্ঘটনা বিমা · ₹২০/বছর)"
+  },
+  "department": "Department of Financial Services, Ministry of Finance",
+  "state": "All India",
+  "application_url": "https://www.jansuraksha.in/",
+  "source_url": "https://www.jansuraksha.in/",
+  "alternate_source_urls": ["https://www.myscheme.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from jansuraksha.in on 25 Dec 2026. Age 18–70; ₹20/year auto-debit covers ₹2L accidental death / total disability and ₹1L partial disability.",
+    "hi": "25 दिसंबर 2026 को jansuraksha.in से सत्यापित। आयु 18–70; ₹20/वर्ष ऑटो-डेबिट।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে jansuraksha.in থেকে যাচাইকৃত। বয়স ১৮–৭০; বছরে ₹২০ অটো-ডেবিট।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "bank_pmsby_ok"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "pmsby_root",
+    "label": { "en": "PMSBY eligibility", "hi": "PMSBY पात्रता", "bn": "PMSBY যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "pmsby_age_min",
+        "label": { "en": "Age at least 18 years", "hi": "आयु कम से कम 18 वर्ष", "bn": "বয়স অন্তত ১৮ বছর" },
+        "field": "age_years",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "type": "condition",
+        "id": "pmsby_age_max",
+        "label": { "en": "Age 70 years or below", "hi": "आयु 70 वर्ष या कम", "bn": "বয়স ৭০ বছর বা তার কম" },
+        "field": "age_years",
+        "op": "lte",
+        "value": 70
+      },
+      {
+        "type": "condition",
+        "id": "pmsby_account",
+        "label": { "en": "Active savings bank or post office account", "hi": "सक्रिय बैंक या पोस्ट ऑफिस बचत खाता", "bn": "সক্রিয় ব্যাংক বা পোস্ট অফিস সেভিংস অ্যাকাউন্ট" },
+        "field": "has_savings_account",
+        "op": "eq",
+        "value": true
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "pmsby_passbook",
+      "label": { "en": "Savings account passbook", "hi": "बचत खाता पासबुक", "bn": "সেভিংস অ্যাকাউন্ট পাসবুক" },
+      "required": true
+    },
+    {
+      "id": "pmsby_nominee",
+      "label": { "en": "Nominee name and relationship", "hi": "नॉमिनी का नाम और रिश्ता", "bn": "নমিনির নাম ও সম্পর্ক" },
+      "required": true
+    }
+  ],
+  "apply_location": {
+    "en": "Any bank branch, post office counter, or Bank Mitra (CSP).",
+    "hi": "किसी भी बैंक शाखा, पोस्ट ऑफिस काउंटर या बैंक मित्र (CSP) पर।",
+    "bn": "যেকোনো ব্যাংক শাখা, পোস্ট অফিস কাউন্টার বা ব্যাংক মিত্র (CSP)-এ।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Ask for the PMSBY auto-debit enrollment form and fill nominee details.",
+        "hi": "PMSBY ऑटो-डेबिट फॉर्म लेकर नॉमिनी विवरण भरें।",
+        "bn": "PMSBY অটো-ডেবিট ফর্ম নিয়ে নমিনির তথ্য পূরণ করুন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Save the acknowledgement slip and maintain ₹20+ before annual renewal.",
+        "hi": "रसीद संभाल कर रखें और वार्षिक नवीनीकरण से पहले ₹20+ बैलेंस रखें।",
+        "bn": "রসিদ সংরক্ষণ করুন এবং বার্ষিক নবায়নের আগে ₹২০+ রাখুন।"
+      }
+    }
+  ]
+}

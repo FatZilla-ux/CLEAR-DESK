@@ -1,0 +1,197 @@
+{
+  "scheme_id": "wb_kanyashree_k2",
+  "name": {
+    "en": "Kanyashree Prakalpa (K2 — ₹25,000 One-Time Grant)",
+    "hi": "कन्याश्री प्रकल्प (K2 — ₹25,000 एकमुश्त अनुदान)",
+    "bn": "কন্যাশ্রী প্রকল্প (K2 — ₹২৫,০০০ এককালীন অনুদান)"
+  },
+  "department": "Department of Women & Child Development and Social Welfare, Government of West Bengal",
+  "state": "West Bengal",
+  "application_url": "https://www.wbkanyashree.gov.in/",
+  "source_url": "https://www.wbkanyashree.gov.in/",
+  "alternate_source_urls": [
+    "https://www.myscheme.gov.in/"
+  ],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-06-30",
+  "version": "2026-27.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Cross-checked on 25 Dec 2026 from wbkanyashree.gov.in, myScheme, and WB district summaries. Note: the legacy ₹1,20,000 income cap has been reported as withdrawn/relaxed for standard K2 — confirm with your school/college Kanyashree desk before applying.",
+    "hi": "25 दिसंबर 2026 को wbkanyashree.gov.in और myScheme सारांश से जांचा गया। पुरानी ₹1,20,000 आय सीमा में छूट की सूचना है — आवेदन से पहले स्कूल/कॉलेज के कन्याश्री डेस्क से पुष्टि करें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে wbkanyashree.gov.in ও myScheme সারাংশ থেকে যাচাই করা হয়েছে। পুরোনো ₹১,২০,০০০ আয়ের সীমা শিথিল/প্রত্যাহার হওয়ার তথ্য আছে — আবেদনের আগে স্কুল/কলেজের কন্যাশ্রী ডেস্কে নিশ্চিত করুন।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "wb_kanyashree_likely_eligible",
+    "needs_information": "wb_kanyashree_needs_info",
+    "does_not_match": "wb_kanyashree_does_not_match",
+    "not_verified": "wb_kanyashree_not_verified"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "kanyashree_k2_root",
+    "label": {
+      "en": "Kanyashree K2 overall eligibility",
+      "hi": "कन्याश्री K2 कुल पात्रता",
+      "bn": "কন্যাশ্রী K2 সামগ্রিক যোগ্যতা"
+    },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "k2_domicile",
+        "label": {
+          "en": "Permanent resident of West Bengal",
+          "hi": "पश्चिम बंगाल की स्थायी निवासी",
+          "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা"
+        },
+        "field": "is_wb_domicile",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "k2_gender",
+        "label": {
+          "en": "Female applicant",
+          "hi": "महिला / छात्रा आवेदक",
+          "bn": "ছাত্রী / মহিলা আবেদনকারী"
+        },
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "type": "condition",
+        "id": "k2_unmarried",
+        "label": {
+          "en": "Unmarried at the time of application",
+          "hi": "आवेदन के समय अविवाहित",
+          "bn": "আবেদনের সময় অবিবাহিতা"
+        },
+        "field": "is_unmarried",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "k2_age_min",
+        "label": {
+          "en": "Age at least 18 completed years",
+          "hi": "आयु कम से कम 18 पूर्ण वर्ष",
+          "bn": "বয়স অন্তত ১৮ পূর্ণ বছর"
+        },
+        "field": "age_years",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "type": "condition",
+        "id": "k2_age_max",
+        "label": {
+          "en": "Age under 19 years (before turning 19)",
+          "hi": "आयु 19 वर्ष से कम",
+          "bn": "বয়স ১৯ বছরের কম"
+        },
+        "field": "age_years",
+        "op": "lt",
+        "value": 19,
+        "note": {
+          "en": "K2 one-time ₹25,000 grant must be applied between the 18th and 19th birthday.",
+          "hi": "₹25,000 का K2 एकमुश्त अनुदान 18वें और 19वें जन्मदिन के बीच आवेदन करना होता है।",
+          "bn": "₹২৫,০০০-এর K2 এককালীন অনুদানের জন্য ১৮ থেকে ১৯ বছর বয়সের মধ্যে আবেদন করতে হয়।"
+        }
+      },
+      {
+        "type": "condition",
+        "id": "k2_enrolled",
+        "label": {
+          "en": "Enrolled in an institution inside West Bengal",
+          "hi": "पश्चिम बंगाल के मान्यता प्राप्त संस्थान में नामांकিত",
+          "bn": "পশ্চিমবঙ্গের স্বীকৃত শিক্ষাপ্রতিষ্ঠানে ভর্তি"
+        },
+        "field": "studying_in_wb_regular_course",
+        "op": "eq",
+        "value": true
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "k2_doc_age",
+      "label": {
+        "en": "Age proof (birth certificate or Madhyamik admit card)",
+        "hi": "आयु प्रमाण (जन्म प्रमाणपत्र या माध्यमिक एडमिट कार्ड)",
+        "bn": "বয়সের প্রমাণপত্র (জন্ম শংসাপত্র বা মাধ্যমিক অ্যাডমিট কার্ড)"
+      },
+      "required": true
+    },
+    {
+      "id": "k2_doc_unmarried",
+      "label": {
+        "en": "Unmarried declaration signed by parent/guardian & certified by institution",
+        "hi": "अभिभावक द्वारा हस्ताक्षरित एवं संस्थान से प्रमाणित अविवाहित घोषणापत्र",
+        "bn": "অভিভাবকের স্বাক্ষরিত ও প্রতিষ্ঠান কর্তৃক প্রত্যয়িত অবিবাহিতা ঘোষণাপত্র"
+      },
+      "required": true
+    },
+    {
+      "id": "k2_doc_enrollment",
+      "label": {
+        "en": "Proof of enrollment issued by the school, college, or training institute",
+        "hi": "स्कूल, कॉलेज या प्रशिक्षण संस्थान का नामांकन प्रमाण",
+        "bn": "স্কুল, কলেজ বা প্রশিক্ষণ প্রতিষ্ঠানের ভর্তির প্রমাণপত্র"
+      },
+      "required": true
+    },
+    {
+      "id": "k2_doc_bank",
+      "label": {
+        "en": "Active bank passbook solely in the applicant's own name",
+        "hi": "केवल आवेदक के अपने नाम का सक्रिय बैंक पासबुक",
+        "bn": "শুধুমাত্র আবেদনকারীর নিজের নামে সক্রিয় ব্যাংক পাসবুক"
+      },
+      "required": true
+    },
+    {
+      "id": "k2_doc_photo",
+      "label": {
+        "en": "Recent passport-size colour photograph",
+        "hi": "हाल का पासपोर्ट साइज रंगीन फोटो",
+        "bn": "সাম্প্রতিক পাসপোর্ট সাইজ রঙিন ছবি"
+      },
+      "required": true
+    }
+  ],
+  "apply_location": {
+    "en": "Collect and submit the Kanyashree K2 form offline at your school or college Kanyashree desk; track status on wbkanyashree.gov.in.",
+    "hi": "अपने स्कूल या कॉलेज के कन्याश्री डेस्क से फॉर्म लेकर ऑफ़लाइन जमा करें; स्थिति wbkanyashree.gov.in पर देखें।",
+    "bn": "আপনার স্কুল বা কলেজের কন্যাশ্রী ডেস্ক থেকে ফর্ম সংগ্রহ করে অফলাইনে জমা দিন; স্ট্যাটাস দেখুন wbkanyashree.gov.in-এ।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Ask your school or college office for the Kanyashree K2 application form before turning 19.",
+        "hi": "19 वर्ष पूरे होने से पहले स्कूल या कॉलेज कार्यालय से K2 फॉर्म लें।",
+        "bn": "১৯ বছর পূর্ণ হওয়ার আগেই স্কুল বা কলেজ অফিস থেকে K2 ফর্ম নিন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Attach age proof, unmarried declaration, enrollment certificate, photo, and bank passbook copy (in your own name).",
+        "hi": "आयु प्रमाण, अविवाहित घोषणापत्र, नामांकन प्रमाण, फोटो और बैंक पासबुक की कॉपी संलग्न करें।",
+        "bn": "বয়সের প্রমাণ, অবিবাহিতা ঘোষণাপত্র, ভর্তির প্রমাণ, ছবি ও নিজের নামের ব্যাংক পাসবুকের কপি যুক্ত করুন।"
+      }
+    },
+    {
+      "step_number": 3,
+      "instruction": {
+        "en": "Submit to the institution nodal officer and keep your Kanyashree ID to track DBT payment online.",
+        "hi": "संस्थान के नोडल अधिकारी को जमा करें और भुगतान ट्रैक करने के लिए कन्याश्री ID सुरक्षित रखें।",
+        "bn": "প্রতিষ্ঠানের নোডাল অফিসারের কাছে জমা দিন এবং DBT স্ট্যাটাস দেখতে কন্যাশ্রী ID সংরক্ষণ করুন।"
+      }
+    }
+  ]
+}

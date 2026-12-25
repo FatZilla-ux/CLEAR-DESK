@@ -1,0 +1,74 @@
+[
+  {
+    "message_id": "bank_msg_q_citizen",
+    "category": "question",
+    "text": {
+      "en": "Are you an Indian citizen?",
+      "hi": "क्या आप भारतीय नागरिक हैं?",
+      "bn": "আপনি কি ভারতীয় নাগরিক?"
+    }
+  },
+  {
+    "message_id": "bank_msg_q_age",
+    "category": "question",
+    "text": {
+      "en": "What is your age in completed years?",
+      "hi": "आपकी पूर्ण वर्षों में आयु कितनी है?",
+      "bn": "আপনার পূর্ণ বয়সের বছর কত?"
+    }
+  },
+  {
+    "message_id": "bank_msg_q_account",
+    "category": "question",
+    "text": {
+      "en": "Do you already have an active savings bank or post office account?",
+      "hi": "क्या आपका पहले से कोई सक्रिय बचत बैंक या पोस्ट ऑफिस खाता है?",
+      "bn": "আপনার কি ইতিমধ্যে একটি সক্রিয় সেভিংস ব্যাংক বা পোস্ট অফিস অ্যাকাউন্ট আছে?"
+    }
+  },
+  {
+    "message_id": "bank_msg_q_taxpayer",
+    "category": "question",
+    "text": {
+      "en": "Are you or have you ever been an income-tax payer?",
+      "hi": "क्या आप आयकरदाता हैं या कभी रहे हैं?",
+      "bn": "আপনি কি আয়করদাতা বা কখনো ছিলেন?"
+    }
+  },
+  {
+    "message_id": "bank_pmjdy_ok",
+    "category": "result",
+    "text": {
+      "en": "You appear eligible to open a zero-balance Jan Dhan account with a RuPay card at any bank branch.",
+      "hi": "आप किसी भी बैंक शाखा में RuPay कार्ड सहित ज़ीरो-बैलेंस जन धन खाता खोलने के लिए पात्र दिख रहे हैं।",
+      "bn": "আপনি যেকোনো ব্যাংক শাখায় RuPay কার্ডসহ জিরো-ব্যালেন্স জন ধন অ্যাকাউন্ট খোলার জন্য যোগ্য।"
+    }
+  },
+  {
+    "message_id": "bank_pmjjby_ok",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for PMJJBY 2 lakh rupee life insurance at 436 rupees per year.",
+      "hi": "आप 436 रुपये वार्षिक प्रीमियम पर 2 लाख रुपये के PMJJBY जीवन बीमा के लिए पात्र दिख रहे हैं।",
+      "bn": "আপনি বছরে ৪৩৬ টাকায় ২ লক্ষ টাকার PMJJBY জীবন বিমার জন্য যোগ্য।"
+    }
+  },
+  {
+    "message_id": "bank_pmsby_ok",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for PMSBY 2 lakh rupee accident insurance at just 20 rupees per year.",
+      "hi": "आप मात्र 20 रुपये वार्षिक पर 2 लाख रुपये के PMSBY दुर्घटना बीमा के लिए पात्र दिख रहे हैं।",
+      "bn": "আপনি মাত্র ২০ টাকায় ২ লক্ষ টাকার PMSBY দুর্ঘটনা বিমার জন্য যোগ্য।"
+    }
+  },
+  {
+    "message_id": "bank_apy_ok",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for Atal Pension Yojana for a guaranteed monthly pension starting at age 60.",
+      "hi": "आप 60 वर्ष के बाद गारंटीड मासिक पेंशन के लिए अटल पेंशन योजना (APY) हेतु पात्र दिख रहे हैं।",
+      "bn": "আপনি ৬০ বছর বয়সের পর নিশ্চিত মাসিক পেনশনের জন্য অটল পেনশন যোজনার যোগ্য।"
+    }
+  }
+]

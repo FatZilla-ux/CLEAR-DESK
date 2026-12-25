@@ -1,0 +1,161 @@
+{
+  "scheme_id": "wb_student_credit_card",
+  "name": {
+    "en": "West Bengal Student Credit Card (up to ₹10 Lakh Loan)",
+    "hi": "पश्चिम बंगाल स्टूडेंट क्रेडिट कार्ड (₹10 लाख तक ऋण)",
+    "bn": "পশ্চিমবঙ্গ স্টুডেন্ট ক্রেডিট কার্ড (₹১০ লক্ষ পর্যন্ত ঋণ)"
+  },
+  "department": "Higher Education Department, Government of West Bengal",
+  "state": "West Bengal",
+  "application_url": "https://wbscc.wb.gov.in/",
+  "source_url": "https://wbscc.wb.gov.in/",
+  "alternate_source_urls": [
+    "https://www.myscheme.gov.in/"
+  ],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026-27.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Cross-checked on 25 Dec 2026 from wbscc.wb.gov.in and WB university guidelines (10-year WB residency, age ≤ 40, up to ₹10 lakh at 4% simple interest, collateral-free with co-borrower). Confirm eligible institutions on wbscc.wb.gov.in.",
+    "hi": "25 दिसंबर 2026 को wbscc.wb.gov.in और विश्वविद्यालय दिशानिर्देशों से जांचा गया (10 वर्ष निवास, आयु ≤ 40, 4% सरल ब्याज पर ₹10 लाख तक ऋण)। संस्थान सूची wbscc.wb.gov.in पर जांचें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে wbscc.wb.gov.in ও বিশ্ববিদ্যালয় নির্দেশিকা থেকে যাচাই করা হয়েছে (১০ বছর বসবাস, বয়স ≤ ৪০, ৪% সরল সুদে ₹১০ লক্ষ পর্যন্ত ঋণ)। wbscc.wb.gov.in-এ প্রতিষ্ঠানের তালিকা যাচাই করুন।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "wb_wbscc_likely_eligible",
+    "needs_information": "wb_wbscc_needs_info",
+    "does_not_match": "wb_wbscc_does_not_match",
+    "not_verified": "wb_wbscc_not_verified"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "wbscc_root",
+    "label": {
+      "en": "WBSCC overall eligibility",
+      "hi": "WBSCC कुल पात्रता",
+      "bn": "WBSCC সামগ্রিক যোগ্যতা"
+    },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "wbscc_residency_10y",
+        "label": {
+          "en": "Resident of West Bengal for at least 10 consecutive years",
+          "hi": "कम से कम 10 लगातार वर्षों से पश्चिम बंगाल के निवासी",
+          "bn": "টানা অন্তত ১০ বছর পশ্চিমবঙ্গের বাসিন্দা"
+        },
+        "field": "wb_residency_10_years",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "wbscc_age",
+        "label": {
+          "en": "Age 40 years or below",
+          "hi": "आयु 40 वर्ष या उससे कम",
+          "bn": "বয়স ৪০ বছর বা তার কম"
+        },
+        "field": "age_years",
+        "op": "lte",
+        "value": 40
+      },
+      {
+        "type": "condition",
+        "id": "wbscc_course",
+        "label": {
+          "en": "Enrolled in Class 10+ / Diploma / UG / PG / Ph.D. / professional course",
+          "hi": "कक्षा 10+ / डिप्लोमा / UG / PG / Ph.D. / व्यावसायिक कोर्स में नामांकিত",
+          "bn": "দশম+ / ডিপ্লোমা / UG / PG / Ph.D. / পেশাগত কোর্সে ভর্তি"
+        },
+        "field": "course_level",
+        "op": "exists",
+        "value": true
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "wbscc_doc_admission",
+      "label": {
+        "en": "Admission receipt & official course fee structure from institution",
+        "hi": "संस्थान की प्रवेश रसीद और आधिकारिक फीस विवरण",
+        "bn": "প্রতিষ্ঠানের ভর্তির রসিদ ও সরকারি ফি কাঠামো"
+      },
+      "required": true
+    },
+    {
+      "id": "wbscc_doc_residency",
+      "label": {
+        "en": "Proof of 10-year West Bengal residency (Voter ID / Ration Card / domicile proof)",
+        "hi": "10 वर्ष पश्चिम बंगाल निवास का प्रमाण",
+        "bn": "১০ বছর পশ্চিমবঙ্গে বসবাসের প্রমাণপত্র"
+      },
+      "required": true,
+      "note": {
+        "en": "Do not enter or store your Aadhaar number in Haq Finder.",
+        "hi": "हक फाइंडर में आधार नंबर दर्ज या सेव न करें।",
+        "bn": "হক ফাইন্ডারে আধার নম্বর দেবেন না বা সংরক্ষণ করবেন না।"
+      }
+    },
+    {
+      "id": "wbscc_doc_age_marks",
+      "label": {
+        "en": "Age proof and mark sheets of last qualifying examination",
+        "hi": "आयु प्रमाण और पिछली परीक्षा की मार्कशीट",
+        "bn": "বয়সের প্রমাণ ও গত পরীক্ষার মার্কশিট"
+      },
+      "required": true
+    },
+    {
+      "id": "wbscc_doc_co_borrower",
+      "label": {
+        "en": "Co-borrower (parent/guardian) signature, PAN or declaration, and address proof",
+        "hi": "सह-उधारकर्ता (अभिभावक) के हस्ताक्षर, PAN या घोषणापत्र और पता प्रमाण",
+        "bn": "সহ-ঋণগ্রহীতা (অভিভাবক)-এর স্বাক্ষর, PAN বা ঘোষণাপত্র ও ঠিকানার প্রমাণ"
+      },
+      "required": true
+    },
+    {
+      "id": "wbscc_doc_photo_sig",
+      "label": {
+        "en": "Student and co-borrower photographs and signatures",
+        "hi": "छात्र और सह-उधारकर्ता के फोटो व हस्ताक्षर",
+        "bn": "ছাত্র/ছাত্রী ও সহ-ঋণগ্রহীতার ছবি ও স্বাক্ষর"
+      },
+      "required": true
+    }
+  ],
+  "apply_location": {
+    "en": "Apply online at wbscc.wb.gov.in; your institution verifies online before forwarding to the selected bank.",
+    "hi": "wbscc.wb.gov.in पर ऑनलाइन आवेदन करें; संस्थान सत्यापन के बाद चयनित बैंक को भेजा जाएगा।",
+    "bn": "wbscc.wb.gov.in-এ অনলাইনে আবেদন করুন; প্রতিষ্ঠান যাচাইয়ের পর নির্বাচিত ব্যাংকে পাঠানো হবে।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Keep your fee structure, admission letter, and parent/guardian co-borrower details ready.",
+        "hi": "अपनी फीस संरचना, प्रवेश पत्र और अभिभावक (सह-उधारकर्ता) का विवरण तैयार रखें।",
+        "bn": "আপনার ফি কাঠামো, ভর্তির চিঠি ও অভিভাবকের (সহ-ঋণগ্রহীতা) তথ্য প্রস্তুত রাখুন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Register and submit the loan application on wbscc.wb.gov.in (max ₹10 lakh, 4% simple interest, collateral-free).",
+        "hi": "wbscc.wb.gov.in पर पंजीकरण कर ऋण आवेदन भरें (अधिकतम ₹10 लाख, 4% सरल ब्याज)।",
+        "bn": "wbscc.wb.gov.in-এ নিবন্ধন করে ঋণের আবেদন করুন (সর্বোচ্চ ₹১০ লক্ষ, ৪% সরল সুদ)।"
+      }
+    },
+    {
+      "step_number": 3,
+      "instruction": {
+        "en": "Track institution approval and bank sanction directly on wbscc.wb.gov.in.",
+        "hi": "संस्थान की स्वीकृति और बैंक मंजूरी सीधे wbscc.wb.gov.in पर ट्रैक करें।",
+        "bn": "প্রতিষ্ঠানের অনুমোদন ও ব্যাংক মঞ্জুরি সরাসরি wbscc.wb.gov.in-এ দেখুন।"
+      }
+    }
+  ]
+}

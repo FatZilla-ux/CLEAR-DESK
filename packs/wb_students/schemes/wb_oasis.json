@@ -1,0 +1,222 @@
+{
+  "scheme_id": "wb_oasis",
+  "name": {
+    "en": "Oasis Post-Matric Scholarship (SC / ST / OBC)",
+    "hi": "ओएसिस पोस्ट-मैट्रिक छात्रवृत्ति (SC / ST / OBC)",
+    "bn": "ওএসিস পোস্ট-ম্যাট্রিক বৃত্তি (SC / ST / OBC)"
+  },
+  "department": "Backward Classes Welfare & Tribal Development Department, Government of West Bengal",
+  "state": "West Bengal",
+  "application_url": "https://oasis.gov.in/",
+  "source_url": "https://oasis.gov.in/",
+  "alternate_source_urls": [
+    "https://www.myscheme.gov.in/"
+  ],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-07-01",
+  "effective_until": "2027-06-30",
+  "version": "2026-27.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Cross-checked on 25 Dec 2026 from oasis.gov.in summaries and WB college notices (SC/ST income cap ₹2,50,000; OBC post-matric cap ₹1,00,000). Confirm live 2026-27 deadline and caste rules on oasis.gov.in.",
+    "hi": "25 दिसंबर 2026 को oasis.gov.in सारांश और कॉलेज सूचनाओं से जांचा गया (SC/ST सीमा ₹2,50,000; OBC सीमा ₹1,00,000)। oasis.gov.in पर 2026-27 की अंतिम तिथि देखें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে oasis.gov.in সারাংশ ও কলেজ বিজ্ঞপ্তি থেকে যাচাই করা হয়েছে (SC/ST সীমা ₹২,৫০,০০০; OBC সীমা ₹১,০০,০০০)। oasis.gov.in-এ ২০২৬-২৭ শেষ তারিখ দেখে নিন।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "wb_oasis_likely_eligible",
+    "needs_information": "wb_oasis_needs_info",
+    "does_not_match": "wb_oasis_does_not_match",
+    "not_verified": "wb_oasis_not_verified"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "oasis_root",
+    "label": {
+      "en": "Oasis Post-Matric overall eligibility",
+      "hi": "ओएसिस पोस्ट-मैट्रिक कुल पात्रता",
+      "bn": "ওএসিস পোস্ট-ম্যাট্রিক সামগ্রিক যোগ্যতা"
+    },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "oasis_domicile",
+        "label": {
+          "en": "Permanent resident of West Bengal",
+          "hi": "पश्चिम बंगाल के स्थायी निवासी",
+          "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা"
+        },
+        "field": "is_wb_domicile",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "oasis_regular_course",
+        "label": {
+          "en": "Studying in a recognized regular post-matric course",
+          "hi": "मान्यता प्राप्त नियमित पोस्ट-मैट्रिक कोर्स में अध्ययनरत",
+          "bn": "স্বীকৃত নিয়মিত পোস্ট-ম্যাট্রিক কোর্সে অধ্যয়নরত"
+        },
+        "field": "studying_in_wb_regular_course",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "oasis_no_dual",
+        "label": {
+          "en": "No other government scholarship for the same course",
+          "hi": "इसी कोर्स के लिए कोई अन्य सरकारी छात्रवृत्ति नहीं",
+          "bn": "একই কোর্সের জন্য অন্য কোনো সরকারি বৃত্তি নেই"
+        },
+        "field": "receives_other_govt_scholarship",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "type": "condition",
+        "id": "oasis_category",
+        "label": {
+          "en": "Belongs to SC, ST, or OBC category",
+          "hi": "SC, ST या OBC श्रेणी से संबंधित",
+          "bn": "SC, ST বা OBC শ্রেণির অন্তর্ভুক্ত"
+        },
+        "field": "social_category",
+        "op": "in",
+        "value": ["sc", "st", "obc"]
+      },
+      {
+        "type": "any",
+        "id": "oasis_income_group",
+        "label": {
+          "en": "Category-wise annual family income limit",
+          "hi": "श्रेणी अनुसार वार्षिक पारिवारिक आय सीमा",
+          "bn": "শ্রেণি অনুযায়ী বার্ষিক পারিবারিক আয়ের সীমা"
+        },
+        "rules": [
+          {
+            "type": "condition",
+            "id": "oasis_income_sc_st",
+            "label": {
+              "en": "SC/ST family income ≤ ₹2,50,000",
+              "hi": "SC/ST पारिवारिक आय ≤ ₹2,50,000",
+              "bn": "SC/ST পারিবারিক আয় ≤ ₹২,৫০,০০০"
+            },
+            "when": [
+              {
+                "field": "social_category",
+                "op": "in",
+                "value": ["sc", "st"]
+              }
+            ],
+            "field": "annual_family_income_inr",
+            "op": "lte",
+            "value": 250000
+          },
+          {
+            "type": "condition",
+            "id": "oasis_income_obc",
+            "label": {
+              "en": "OBC post-matric family income ≤ ₹1,00,000",
+              "hi": "OBC पोस्ट-मैट्रिक पारिवारिक आय ≤ ₹1,00,000",
+              "bn": "OBC পোস্ট-ম্যাট্রিক পারিবারিক আয় ≤ ₹১,০০,০০০"
+            },
+            "when": [
+              {
+                "field": "social_category",
+                "op": "eq",
+                "value": "obc"
+              }
+            ],
+            "field": "annual_family_income_inr",
+            "op": "lte",
+            "value": 100000
+          }
+        ]
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "oasis_doc_caste",
+      "label": {
+        "en": "Valid SC / ST / OBC caste certificate issued in West Bengal",
+        "hi": "पश्चिम बंगाल द्वारा जारी वैध SC / ST / OBC जाति प्रमाणपत्र",
+        "bn": "পশ্চিমবঙ্গ থেকে ইস্যু করা বৈধ SC / ST / OBC জাতিগত শংসাপত্র"
+      },
+      "required": true
+    },
+    {
+      "id": "oasis_doc_income",
+      "label": {
+        "en": "Valid annual family income certificate",
+        "hi": "वैध वार्षिक पारिवारिक आय प्रमाणपत्र",
+        "bn": "বৈধ বার্ষিক পারিবারিক আয়ের শংসাপত্র"
+      },
+      "required": true
+    },
+    {
+      "id": "oasis_doc_marksheet",
+      "label": {
+        "en": "Mark sheet of last qualifying exam",
+        "hi": "पिछली योग्यता परीक्षा की मार्कशीट",
+        "bn": "গত যোগ্যতা নির্ণায়ক পরীক্ষার মার্কশিট"
+      },
+      "required": true
+    },
+    {
+      "id": "oasis_doc_admission",
+      "label": {
+        "en": "Current year admission / fee receipt",
+        "hi": "चालू वर्ष की प्रवेश / फीस रसीद",
+        "bn": "চলতি বছরের ভর্তির / ফি রসিদ"
+      },
+      "required": true
+    },
+    {
+      "id": "oasis_doc_bank",
+      "label": {
+        "en": "Active bank passbook (NPCI/DBT linked) in student's name",
+        "hi": "छात्र के नाम की सक्रिय बैंक पासबुक (DBT लिंक्ड)",
+        "bn": "ছাত্র/ছাত্রীর নামের সক্রিয় ব্যাংক পাসবুক (DBT যুক্ত)"
+      },
+      "required": true,
+      "note": {
+        "en": "Do not enter or store your Aadhaar number in Haq Finder.",
+        "hi": "हक फाइंडर में आधार नंबर दर्ज या सेव न करें।",
+        "bn": "হক ফাইন্ডারে আধার নম্বর দেবেন না বা সংরক্ষণ করবেন না।"
+      }
+    }
+  ],
+  "apply_location": {
+    "en": "Register and apply online at oasis.gov.in, then submit the printed form to your school/college office or BDO/PO-cum-DWO.",
+    "hi": "oasis.gov.in पर ऑनलाइन आवेदन करें, फिर प्रिंटेड फॉर्म स्कूल/कॉलेज या BDO/DWO कार्यालय में जमा करें।",
+    "bn": "oasis.gov.in-এ অনলাইনে আবেদন করুন, তারপর প্রিন্ট ফর্ম স্কুল/কলেজ বা BDO/DWO অফিসে জমা দিন।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Check the latest 2026-27 Oasis notice and registration window on oasis.gov.in.",
+        "hi": "oasis.gov.in पर 2026-27 की ताज़ा सूचना और तिथि देखें।",
+        "bn": "oasis.gov.in-এ ২০২৬-২৭ বিজ্ঞপ্তি ও আবেদনের তারিখ দেখে নিন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Register with your West Bengal caste certificate details, fill the post-matric application, and download the printed copy.",
+        "hi": "जाति प्रमाणपत्र के विवरण से पंजीकरण करें, पोस्ट-मैट्रिक फॉर्म भरें और प्रिंट डाउनलोड करें।",
+        "bn": "জাতিগত শংসাপত্রের তথ্য দিয়ে নিবন্ধন করুন, পোস্ট-ম্যাট্রিক ফর্ম পূরণ করে প্রিন্ট নিন।"
+      }
+    },
+    {
+      "step_number": 3,
+      "instruction": {
+        "en": "Submit the signed hard copy with copies of mark sheet, income certificate, and bank passbook for BDO/institute verification.",
+        "hi": "मार्कशीट, आय प्रमाणपत्र और बैंक पासबुक की कॉपी सहित हस्ताक्षरित फॉर्म सत्यापन के लिए जमा करें।",
+        "bn": "মার্কশিট, আয়ের শংসাপত্র ও ব্যাংক পাসবুকের কপিসহ স্বাক্ষরিত ফর্ম যাচাইয়ের জন্য জমা দিন।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "scheme_id": "in_jsy_wb",
+  "name": {
+    "en": "Janani Suraksha Yojana (Safe Delivery Assistance · JSY)",
+    "hi": "जननी सुरक्षा योजना (सुरक्षित प्रसव सहायता · JSY)",
+    "bn": "জননী সুরক্ষা যোজনা (নিরাপদ প্রসব সহায়তা · JSY)"
+  },
+  "department": "National Health Mission (NHM), Ministry of Health & Family Welfare",
+  "state": "West Bengal (HPS Rules)",
+  "application_url": "https://nhm.gov.in/",
+  "source_url": "https://www.myscheme.gov.in/",
+  "alternate_source_urls": ["https://nhm.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from myScheme / NHM summaries on 25 Dec 2026. West Bengal is categorized as a High Performing State (BPL/SC/ST pregnant women delivering in a govt or accredited facility: ₹700 rural / ₹600 urban). Confirm latest amount with your ASHA/ANM worker.",
+    "hi": "25 दिसंबर 2026 को myScheme / NHM सारांश से सत्यापित। पश्चिम बंगाल में BPL/SC/ST गर्भवती महिलाओं के लिए (ग्रामीण ₹700 / शहरी ₹600)। ASHA/ANM से पुष्टि करें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে myScheme / NHM সারাংশ থেকে যাচাইকৃত। পশ্চিমবঙ্গে BPL/SC/ST গর্ভবতী মায়েদের জন্য (গ্রামীণ ₹৭০০ / শহর ₹৬০০)। ASHA/ANM-এর সঙ্গে নিশ্চিত করুন।"
+  },
+  "summary_message_ids": { "likely_eligible": "health_jsy_ok" },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "jsy_root",
+    "label": { "en": "JSY eligibility (WB)", "hi": "JSY पात्रता (WB)", "bn": "JSY যোগ্যতা (WB)" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "jsy_pregnant",
+        "label": { "en": "Expectant mother delivering at government/accredited facility", "hi": "सरकारी/मान्यता प्राप्त अस्पताल में प्रसव की योजना", "bn": "সরকারি/অনুমোদিত হাসপাতালে প্রসবের পরিকল্পনা" },
+        "field": "is_pregnant_woman",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "jsy_bpl_sc_st",
+        "label": { "en": "Belongs to BPL, SC, or ST category", "hi": "BPL, SC या ST श्रेणी से संबंधित", "bn": "BPL, SC বা ST শ্রেণির অন্তর্ভুক্ত" },
+        "field": "is_bpl_or_sc_st",
+        "op": "eq",
+        "value": true
+      }
+    ]
+  },
+  "required_documents": [
+    { "id": "jsy_mcp", "label": { "en": "Mother & Child Protection (MCP) card", "hi": "मातृ एवं शिशु सुरक्षा (MCP) कार्ड", "bn": "মা ও শিশু সুরক্ষা (MCP) কার্ড" }, "required": true },
+    { "id": "jsy_bpl_caste", "label": { "en": "BPL card or SC/ST certificate", "hi": "BPL कार्ड या SC/ST प्रमाणपत्र", "bn": "BPL কার্ড বা SC/ST শংসাপত্র" }, "required": true },
+    { "id": "jsy_bank", "label": { "en": "Active bank passbook in mother's name (for DBT)", "hi": "मां के नाम की सक्रिय बैंक पासबुक (DBT हेतु)", "bn": "মায়ের নামের সক্রিয় ব্যাংক পাসবুক (DBT-এর জন্য)" }, "required": true }
+  ],
+  "apply_location": {
+    "en": "Register with your local ASHA worker, ANM, or Primary Health Centre (PHC).",
+    "hi": "स्थानीय ASHA कार्यकर्ता, ANM या प्राथमिक स्वास्थ्य केंद्र (PHC) में पंजीकरण करें।",
+    "bn": "স্থানীয় ASHA কর্মী, ANM বা প্রাথমিক স্বাস্থ্যকেন্দ্রে (PHC) নথিভুক্ত করুন।"
+  },
+  "next_steps": [
+    { "step_number": 1, "instruction": { "en": "Bring your MCP card, BPL/SC/ST proof, and bank passbook to your ASHA/ANM worker during antenatal checkups.", "hi": "जांच के दौरान MCP कार्ड, BPL/SC/ST प्रमाण और पासबुक ASHA/ANM को दिखाएं।", "bn": "চেকআপের সময় MCP কার্ড, BPL/SC/ST প্রমাণ ও পাসবুক ASHA/ANM-কে দেখান।" } },
+    { "step_number": 2, "instruction": { "en": "Request JSY verification at the government hospital desk before discharge.", "hi": "छुट्टी से पहले सरकारी अस्पताल डेस्क पर JSY सत्यापन पूरा करें।", "bn": "ছুটির আগে সরকারি হাসপাতালের ডেস্কে JSY যাচাই সম্পন্ন করুন।" } }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "scheme_id": "in_pmjdy",
+  "name": {
+    "en": "PM Jan Dhan Yojana (Zero-Balance Bank Account)",
+    "hi": "पीएम जन धन योजना (ज़ीरो-बैलेंस बैंक खाता)",
+    "bn": "পিএম জন ধন যোজনা (জিরো-ব্যালেন্স ব্যাংক অ্যাকাউন্ট)"
+  },
+  "department": "Department of Financial Services, Ministry of Finance",
+  "state": "All India",
+  "application_url": "https://pmjdy.gov.in/",
+  "source_url": "https://pmjdy.gov.in/",
+  "alternate_source_urls": ["https://www.myscheme.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from pmjdy.gov.in and myScheme on 25 Dec 2026. Minors aged 10+ may open an account with a guardian. Includes zero minimum balance and RuPay card with ₹2 lakh accidental cover (check card activation rules).",
+    "hi": "25 दिसंबर 2026 को pmjdy.gov.in और myScheme से सत्यापित। 10+ आयु के नाबालिग अभिभावक के साथ खाता खोल सकते हैं।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে pmjdy.gov.in ও myScheme থেকে যাচাইকৃত। ১০+ বছরের অপ্রাপ্তবয়স্করা অভিভাবকের সঙ্গে অ্যাকাউন্ট খুলতে পারে।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "bank_pmjdy_ok"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "pmjdy_root",
+    "label": { "en": "PMJDY eligibility", "hi": "PMJDY पात्रता", "bn": "PMJDY যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "pmjdy_citizen",
+        "label": { "en": "Indian citizen", "hi": "भारतीय नागरिक", "bn": "ভারতীয় নাগরিক" },
+        "field": "is_indian_citizen",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "pmjdy_age",
+        "label": { "en": "Age 10 years or above", "hi": "आयु 10 वर्ष या अधिक", "bn": "বয়স ১০ বছর বা তার বেশি" },
+        "field": "age_years",
+        "op": "gte",
+        "value": 10
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "pmjdy_id",
+      "label": {
+        "en": "Any officially valid ID / address proof (Voter ID, Ration Card, PAN, etc.)",
+        "hi": "कोई भी वैध पहचान / पता प्रमाण (वोटर आईडी, राशन कार्ड, PAN आदि)",
+        "bn": "যেকোনো বৈধ পরিচয় / ঠিকানার প্রমাণপত্র (ভোটার আইডি, রেশন কার্ড, PAN ইত্যাদি)"
+      },
+      "required": true,
+      "note": {
+        "en": "Keep originals with you only at the bank branch — never enter Aadhaar in Haq Finder.",
+        "hi": "मूल पहचानपत्र केवल बैंक शाखा में ले जाएं — हक फाइंडर में आधार दर्ज न करें।",
+        "bn": "আসল পরিচয়পত্র কেবল ব্যাংক শাখায় নিয়ে যান — হক ফাইন্ডারে আধার দেবেন না।"
+      }
+    },
+    {
+      "id": "pmjdy_photo",
+      "label": { "en": "Two recent passport-size photographs", "hi": "दो हाल के पासपोर्ट फोटो", "bn": "দুটি সাম্প্রতিক পাসপোর্ট সাইজ ছবি" },
+      "required": true
+    }
+  ],
+  "apply_location": {
+    "en": "Visit any public or private bank branch or authorized Bank Mitra (CSP) counter.",
+    "hi": "किसी भी सरकारी/निजी बैंक शाखा या बैंक मित्र (CSP) केंद्र पर जाएं।",
+    "bn": "যেকোনো সরকারি/বেসরকারি ব্যাংক শাখা বা ব্যাংক মিত্র (CSP) কেন্দ্রে যান।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Ask for the PMJDY (zero-balance BSBD) account opening form at the branch help desk.",
+        "hi": "बैंक हेल्प डेस्क से PMJDY (ज़ीरो-बैलेंस) खाता खोलने का फॉर्म लें।",
+        "bn": "ব্যাংকের হেল্প ডেস্ক থেকে PMJDY (জিরো-ব্যালেন্স) অ্যাকাউন্ট খোলার ফর্ম নিন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Complete KYC with your ID proof and photographs, and request your RuPay debit card.",
+        "hi": "पहचान प्रमाण और फोटो के साथ KYC पूरा करें और RuPay डेबिट कार्ड मांगें।",
+        "bn": "পরিচয়পত্র ও ছবি দিয়ে KYC সম্পন্ন করুন এবং RuPay ডেবিট কার্ড নিন।"
+      }
+    }
+  ]
+}

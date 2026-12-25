@@ -1,0 +1,52 @@
+{
+  "scheme_id": "in_post_ppf",
+  "name": {
+    "en": "Public Provident Fund (PPF — 15-Year Savings)",
+    "hi": "पब्लिक प्रोविडेंट फंड (PPF — 15 वर्षीय बचत)",
+    "bn": "পাবলিক প্রভিডেন্ট ফান্ড (PPF — ১৫ বছরের সঞ্চয়)"
+  },
+  "department": "Department of Posts / Ministry of Finance, Government of India",
+  "state": "All India",
+  "application_url": "https://www.indiapost.gov.in/",
+  "source_url": "https://www.nsiindia.gov.in/",
+  "alternate_source_urls": ["https://www.indiapost.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from India Post & NSI India summaries on 25 Dec 2026. Open to resident Indians (1 account per person; guardian may open for a minor). 15-year maturity, extendable in 5-year blocks.",
+    "hi": "25 दिसंबर 2026 को इंडिया पोस्ट व NSI इंडिया से सत्यापित। प्रति व्यक्ति 1 खाता; 15 वर्ष अवधि।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে ইন্ডিয়া পোস্ট ও NSI ইন্ডিয়া থেকে যাচাইকৃত। জনপ্রতি ১টি অ্যাকাউন্ট; ১৫ বছর মেয়াদ।"
+  },
+  "summary_message_ids": { "likely_eligible": "post_ppf_ok" },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "ppf_root",
+    "label": { "en": "PPF eligibility", "hi": "PPF पात्रता", "bn": "PPF যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "ppf_res",
+        "label": { "en": "Resident Indian", "hi": "भारतीय निवासी", "bn": "ভারতীয় বাসিন্দা" },
+        "field": "is_resident_indian",
+        "op": "eq",
+        "value": true
+      }
+    ]
+  },
+  "required_documents": [
+    { "id": "ppf_kyc", "label": { "en": "ID & address proof (PAN / Voter ID) + 2 photos", "hi": "पहचान व पता प्रमाण + 2 फोटो", "bn": "পরিচয় ও ঠিকানার প্রমাণ + ২টি ছবি" }, "required": true },
+    { "id": "ppf_deposit", "label": { "en": "Opening deposit (minimum ₹500/year)", "hi": "शुरुआती जमा (न्यूनतम ₹500/वर्ष)", "bn": "প্রাথমিক জমা (ন্যূনতম ₹৫০০/বছর)" }, "required": true }
+  ],
+  "apply_location": {
+    "en": "Open at any India Post office or authorized bank branch.",
+    "hi": "किसी भी डाकघर या अधिकृत बैंक शाखा में खोलें।",
+    "bn": "যেকোনো পোস্ট অফিস বা অনুমোদিত ব্যাংক শাখায় খুলুন।"
+  },
+  "next_steps": [
+    { "step_number": 1, "instruction": { "en": "Confirm you do not already hold an active PPF account (only one is allowed).", "hi": "पुष्टि करें कि आपका पहले से कोई सक्रिय PPF खाता नहीं है।", "bn": "নিশ্চিত করুন যে আপনার আগে থেকে অন্য কোনো PPF অ্যাকাউন্ট নেই।" } },
+    { "step_number": 2, "instruction": { "en": "Submit the PPF form with KYC, nominee details, and ₹500+ deposit.", "hi": "KYC, नॉमिनी विवरण और ₹500+ जमा सहित PPF फॉर्म जमा करें।", "bn": "KYC, নমিনির তথ্য ও ₹৫০০+ জমা দিয়ে PPF ফর্ম জমা দিন।" } }
+  ]
+}

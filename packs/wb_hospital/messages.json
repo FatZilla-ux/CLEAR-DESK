@@ -1,0 +1,83 @@
+[
+  {
+    "message_id": "health_msg_q_wb",
+    "category": "question",
+    "text": {
+      "en": "Is your family a permanent resident of West Bengal?",
+      "hi": "क्या आपका परिवार पश्चिम बंगाल का स्थायी निवासी है?",
+      "bn": "আপনার পরিবার কি পশ্চিমবঙ্গের স্থায়ী বাসিন্দা?"
+    }
+  },
+  {
+    "message_id": "health_msg_q_age",
+    "category": "question",
+    "text": {
+      "en": "What is the patient's or applicant's age in completed years?",
+      "hi": "मरीज़ या आवेदक की पूर्ण वर्षों में आयु कितनी है?",
+      "bn": "রোগী বা আবেদনকারীর পূর্ণ বয়সের বছর কত?"
+    }
+  },
+  {
+    "message_id": "health_msg_q_allowance",
+    "category": "question",
+    "text": {
+      "en": "Does anyone in the family receive a regular government medical allowance?",
+      "hi": "क्या परिवार में किसी को सरकारी नियमित मेडिकल भत्ता मिलता है?",
+      "bn": "পরিবারে কেউ কি নিয়মিত সরকারি মেডিকেল ভাতা পান?"
+    }
+  },
+  {
+    "message_id": "health_msg_q_cghs",
+    "category": "question",
+    "text": {
+      "en": "Are you currently covered under CGHS, ECHS, or Ayushman CAPF?",
+      "hi": "क्या आप CGHS, ECHS या आयुष्मान CAPF के तहत आते हैं?",
+      "bn": "আপনি কি CGHS, ECHS বা আয়ুষ্মান CAPF-এর আওতায় আছেন?"
+    }
+  },
+  {
+    "message_id": "health_msg_q_pregnant",
+    "category": "question",
+    "text": {
+      "en": "Is this check for an expectant mother planning delivery at a government hospital?",
+      "hi": "क्या यह जांच गर्भवती महिला के सरकारी अस्पताल प्रसव के लिए है?",
+      "bn": "এটি কি সরকারি হাসপাতালে প্রসবের জন্য গর্ভবতী মায়ের যাচাই?"
+    }
+  },
+  {
+    "message_id": "health_msg_q_bpl",
+    "category": "question",
+    "text": {
+      "en": "Does the family belong to BPL, SC, or ST category?",
+      "hi": "क्या परिवार BPL, SC या ST श्रेणी से संबंधित है?",
+      "bn": "পরিবারটি কি BPL, SC বা ST শ্রেণির অন্তর্ভুক্ত?"
+    }
+  },
+  {
+    "message_id": "health_ss_ok",
+    "category": "result",
+    "text": {
+      "en": "Your family looks likely eligible for Swasthya Sathi cashless health cover up to 5 lakh rupees per year.",
+      "hi": "आपका परिवार प्रति वर्ष 5 लाख रुपये तक के कैशलेस स्वास्थ्य साथी कवर के लिए पात्र दिख रहा है।",
+      "bn": "আপনার পরিবার বছরে ৫ লক্ষ টাকা পর্যন্ত ক্যাশলেস স্বাস্থ্য সাথী প্রকল্পের জন্য যোগ্য।"
+    }
+  },
+  {
+    "message_id": "health_pmjay70_ok",
+    "category": "result",
+    "text": {
+      "en": "You appear eligible for Ayushman Vay Vandana 5 lakh rupee senior health cover for age 70 and above. Check hospital empanelment in your state.",
+      "hi": "आप 70+ आयु के लिए 5 लाख रुपये के आयुष्मान वय वंदना कवर हेतु पात्र दिख रहे हैं। अपने राज्य में अस्पताल सूची जांचें।",
+      "bn": "আপনি ৭০+ বয়সের জন্য ৫ লক্ষ টাকার আয়ুষ্মান বয় বন্দনা প্রকল্পের যোগ্য। আপনার রাজ্যে হাসপাতালের তালিকা যাচাই করুন।"
+    }
+  },
+  {
+    "message_id": "health_jsy_ok",
+    "category": "result",
+    "text": {
+      "en": "You look likely eligible for Janani Suraksha Yojana cash assistance for institutional delivery. Speak with your ASHA or ANM worker.",
+      "hi": "आप संस्थागत प्रसव के लिए जननी सुरक्षा योजना की सहायता हेतु पात्र दिख रही हैं। अपनी ASHA या ANM से संपर्क करें।",
+      "bn": "আপনি হাসপাতালে প্রসবের জন্য জননী সুরক্ষা যোজনার আর্থিক সহায়তার যোগ্য। আপনার ASHA বা ANM-এর সঙ্গে কথা বলুন।"
+    }
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "message_id": "post_msg_q_resident",
+    "category": "question",
+    "text": {
+      "en": "Are you currently a resident Indian?",
+      "hi": "क्या आप वर्तमान में भारत के निवासी हैं?",
+      "bn": "আপনি কি বর্তমানে ভারতের বাসিন্দা?"
+    }
+  },
+  {
+    "message_id": "post_msg_q_age",
+    "category": "question",
+    "text": {
+      "en": "What is the applicant's age in completed years?",
+      "hi": "आवेदक की पूर्ण वर्षों में आयु कितनी है?",
+      "bn": "আবেদনকারীর পূর্ণ বয়সের বছর কত?"
+    }
+  },
+  {
+    "message_id": "post_msg_q_girl",
+    "category": "question",
+    "text": {
+      "en": "Are you opening an account for a girl child below 10 years of age?",
+      "hi": "क्या आप 10 वर्ष से कम उम्र की बालिका के लिए खाता खोल रहे हैं?",
+      "bn": "আপনি কি ১০ বছরের কম বয়সী কন্যাসন্তানের জন্য অ্যাকাউন্ট খুলছেন?"
+    }
+  },
+  {
+    "message_id": "post_msg_q_retired",
+    "category": "question",
+    "text": {
+      "en": "Have you retired under superannuation or VRS within the last month?",
+      "hi": "क्या आप पिछले एक महीने में सेवानिवृत्ति या VRS से रिटायर हुए हैं?",
+      "bn": "আপনি কি গত এক মাসের মধ্যে অবসর বা VRS নিয়েছেন?"
+    }
+  },
+  {
+    "message_id": "post_ssy_ok",
+    "category": "result",
+    "text": {
+      "en": "You appear eligible to open a Sukanya Samriddhi Yojana account at your post office for a girl child under 10.",
+      "hi": "आप 10 वर्ष से कम उम्र की बेटी के लिए डाकघर में सुकन्या समृद्धि खाता खोलने के पात्र दिख रहे हैं।",
+      "bn": "আপনি ১০ বছরের কম বয়সী মেয়ের জন্য ডাকঘরে সুকন্যা সমৃদ্ধি অ্যাকাউন্ট খোলার যোগ্য।"
+    }
+  },
+  {
+    "message_id": "post_scss_ok",
+    "category": "result",
+    "text": {
+      "en": "You appear eligible for the Senior Citizens Savings Scheme at any post office branch.",
+      "hi": "आप किसी भी डाकघर में वरिष्ठ नागरिक बचत योजना (SCSS) के लिए पात्र दिख रहे हैं।",
+      "bn": "আপনি যেকোনো ডাকঘরে সিনিয়র সিটিজেন সেভিংস স্কিমের জন্য যোগ্য।"
+    }
+  },
+  {
+    "message_id": "post_mis_ok",
+    "category": "result",
+    "text": {
+      "en": "You appear eligible for the Post Office Monthly Income Scheme.",
+      "hi": "आप पोस्ट ऑफिस मासिक आय योजना (MIS) के लिए पात्र दिख रहे हैं।",
+      "bn": "আপনি পোস্ট অফিস মাসিক আয় প্রকল্পের জন্য যোগ্য।"
+    }
+  },
+  {
+    "message_id": "post_ppf_ok",
+    "category": "result",
+    "text": {
+      "en": "You appear eligible to open a Public Provident Fund account at your post office.",
+      "hi": "आप डाकघर में पब्लिक प्रोविडेंट फंड (PPF) खाता खोलने के पात्र दिख रहे हैं।",
+      "bn": "আপনি ডাকঘরে পাবলিক প্রভিডেন্ট ফান্ড (PPF) অ্যাকাউন্ট খোলার যোগ্য।"
+    }
+  }
+]

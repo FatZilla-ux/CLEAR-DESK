@@ -1,0 +1,293 @@
+{
+  "scheme_id": "wb_aikyashree_svmcm",
+  "name": {
+    "en": "Aikyashree — SVMCM for Minorities (WBMDFC)",
+    "hi": "ऐक्यश्री — अल्पसंख्यक SVMCM छात्रवृत्ति (WBMDFC)",
+    "bn": "ঐক্যশ্রী — সংখ্যালঘুদের জন্য SVMCM বৃত্তি (WBMDFC)"
+  },
+  "department": "West Bengal Minorities' Development & Finance Corporation (WBMDFC)",
+  "state": "West Bengal",
+  "application_url": "https://wbmdfcscholarship.in/",
+  "source_url": "https://wbmdfcscholarship.in/",
+  "alternate_source_urls": [
+    "https://www.myscheme.gov.in/"
+  ],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-07-01",
+  "effective_until": "2027-06-30",
+  "version": "2026-27.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Cross-checked on 25 Dec 2026 from WBMDFC Aikyashree / WB college guidelines and Vikaspedia summaries. Confirm exact 2026-27 deadline and UG Engineering cutoff (55% vs 60%) on wbmdfcscholarship.in.",
+    "hi": "25 दिसंबर 2026 को WBMDFC ऐक्यश्री / कॉलेज दिशानिर्देशों और विकासपीडिया से जांचा गया। wbmdfcscholarship.in पर सटीक अंतिम तिथि और इंजीनियरिंग कटऑफ (55% बनाम 60%) की पुष्टि करें।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে WBMDFC ঐক্যশ্রী / কলেজ নির্দেশিকা ও বিকাশপিডিয়া থেকে যাচাই করা হয়েছে। wbmdfcscholarship.in-এ সঠিক শেষ তারিখ ও ইঞ্জিনিয়ারিং কাটঅফ (৫৫% বনাম ৬০%) নিশ্চিত করুন।"
+  },
+  "summary_message_ids": {
+    "likely_eligible": "wb_aikyashree_likely_eligible",
+    "needs_information": "wb_aikyashree_needs_info",
+    "does_not_match": "wb_aikyashree_does_not_match",
+    "not_verified": "wb_aikyashree_not_verified"
+  },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "aikyashree_svmcm_root",
+    "label": {
+      "en": "Aikyashree SVMCM overall eligibility",
+      "hi": "ऐक्यश्री SVMCM कुल पात्रता",
+      "bn": "ঐক্যশ্রী SVMCM সামগ্রিক যোগ্যতা"
+    },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "aik_domicile",
+        "label": {
+          "en": "Permanent resident of West Bengal",
+          "hi": "पश्चिम बंगाल के स्थायी निवासी",
+          "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা"
+        },
+        "field": "is_wb_domicile",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "aik_regular_course",
+        "label": {
+          "en": "Regular full-time course inside West Bengal",
+          "hi": "पश्चिम बंगाल में नियमित फुल-टाइम कोर्स",
+          "bn": "পশ্চিমবঙ্গে নিয়মিত ফুল-টাইম কোর্স"
+        },
+        "field": "studying_in_wb_regular_course",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "condition",
+        "id": "aik_minority",
+        "label": {
+          "en": "Belongs to a notified minority community",
+          "hi": "अधिसूचित अल्पसंख्यक समुदाय से",
+          "bn": "সংখ্যালঘু সম্প্রদায়ের অন্তর্ভুক্ত"
+        },
+        "field": "is_minority_community",
+        "op": "eq",
+        "value": true,
+        "note": {
+          "en": "Covers Muslim, Christian, Buddhist, Sikh, Jain, and Parsi students of West Bengal.",
+          "hi": "पश्चिम बंगाल के मुस्लिम, ईसाई, बौद्ध, सिख, जैन और पारसी छात्रों के लिए।",
+          "bn": "পশ্চিমবঙ্গের মুসলিম, খ্রিস্টান, বৌদ্ধ, শিখ, জৈন ও পার্সি ছাত্রছাত্রীদের জন্য।"
+        }
+      },
+      {
+        "type": "condition",
+        "id": "aik_no_dual",
+        "label": {
+          "en": "No other government scholarship for the same course",
+          "hi": "इसी कोर्स के लिए कोई अन्य सरकारी छात्रवृत्ति नहीं",
+          "bn": "একই কোর্সের জন্য অন্য কোনো সরকারি বৃত্তি নেই"
+        },
+        "field": "receives_other_govt_scholarship",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "type": "condition",
+        "id": "aik_income",
+        "label": {
+          "en": "Annual family income ≤ ₹2,50,000",
+          "hi": "वार्षिक पारिवारिक आय ≤ ₹2,50,000",
+          "bn": "বার্ষিক পারিবারিক আয় ≤ ₹২,৫০,০০০"
+        },
+        "field": "annual_family_income_inr",
+        "op": "lte",
+        "value": 250000
+      },
+      {
+        "type": "any",
+        "id": "aik_marks_group",
+        "label": {
+          "en": "Course-level marks requirement",
+          "hi": "कोर्स स्तर के अनुसार अंक",
+          "bn": "কোর্সের স্তর অনুযায়ী নম্বর"
+        },
+        "rules": [
+          {
+            "type": "condition",
+            "id": "aik_marks_hs_ug",
+            "label": {
+              "en": "At least 60% for HS / UG / Diploma",
+              "hi": "HS / UG / डिप्लोमा के लिए कम से कम 60% अंक",
+              "bn": "HS / UG / ডিপ্লোমার জন্য অন্তত ৬০% নম্বর"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "in",
+                "value": ["hs", "ug", "diploma"]
+              }
+            ],
+            "field": "last_exam_percentage",
+            "op": "gte",
+            "value": 60
+          },
+          {
+            "type": "condition",
+            "id": "aik_marks_ug_eng",
+            "label": {
+              "en": "At least 55% for UG Engineering",
+              "hi": "UG इंजीनियरिंग के लिए कम से कम 55% अंक",
+              "bn": "UG ইঞ্জিনিয়ারিংয়ের জন্য অন্তত ৫৫% নম্বর"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "eq",
+                "value": "ug_engineering"
+              }
+            ],
+            "field": "last_exam_percentage",
+            "op": "gte",
+            "value": 55
+          },
+          {
+            "type": "condition",
+            "id": "aik_marks_pg_gen",
+            "label": {
+              "en": "At least 53% for PG General",
+              "hi": "PG सामान्य के लिए कम से कम 53% अंक",
+              "bn": "PG সাধারণের জন্য অন্তত ৫৩% নম্বর"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "in",
+                "value": ["pg_general", "pg_kanyashree_k3"]
+              }
+            ],
+            "field": "last_exam_percentage",
+            "op": "gte",
+            "value": 53
+          },
+          {
+            "type": "condition",
+            "id": "aik_marks_pg_tech",
+            "label": {
+              "en": "At least 55% for PG Technical / Ph.D.",
+              "hi": "PG तकनीकी / पीएच.डी. के लिए कम से कम 55% अंक",
+              "bn": "PG টেকনিক্যাল / পিএইচ.ডি.-এর জন্য অন্তত ৫৫% নম্বর"
+            },
+            "when": [
+              {
+                "field": "course_level",
+                "op": "in",
+                "value": ["pg_technical", "phd"]
+              }
+            ],
+            "field": "last_exam_percentage",
+            "op": "gte",
+            "value": 55
+          }
+        ]
+      }
+    ]
+  },
+  "required_documents": [
+    {
+      "id": "aik_doc_marksheet",
+      "label": {
+        "en": "Mark sheet of last qualifying exam",
+        "hi": "पिछली योग्यता परीक्षा की मार्कशीट",
+        "bn": "গত যোগ্যতা নির্ণায়ক পরীক্ষার মার্কশিট"
+      },
+      "required": true
+    },
+    {
+      "id": "aik_doc_income",
+      "label": {
+        "en": "Family income certificate from BDO, SDO, or municipal Executive Officer",
+        "hi": "BDO, SDO या नगर निकाय अधिकारी का पारिवारिक आय प्रमाणपत्र",
+        "bn": "BDO, SDO বা পৌরসভা অফিসারের পারিবারিক আয়ের শংসাপত্র"
+      },
+      "required": true
+    },
+    {
+      "id": "aik_doc_admission",
+      "label": {
+        "en": "Current year admission / fee receipt",
+        "hi": "चालू वर्ष की प्रवेश / फीस रसीদ",
+        "bn": "চলতি বছরের ভর্তির / ফি রসিদ"
+      },
+      "required": true
+    },
+    {
+      "id": "aik_doc_bank",
+      "label": {
+        "en": "Active Aadhaar-seeded bank passbook in the student's name",
+        "hi": "छात्र के नाम से सक्रिय बैंक पासबुक",
+        "bn": "ছাত্র/ছাত্রীর নামে সক্রিয় ব্যাংক পাসবুক"
+      },
+      "required": true,
+      "note": {
+        "en": "Do not enter or store your Aadhaar number in Haq Finder.",
+        "hi": "हक फाइंडर में आधार नंबर दर्ज या सेव न करें।",
+        "bn": "হক ফাইন্ডারে আধার নম্বর দেবেন না বা সংরক্ষণ করবেন না।"
+      }
+    },
+    {
+      "id": "aik_doc_inst_verification",
+      "label": {
+        "en": "Institute verification form signed by Head of Institution",
+        "hi": "संस्थान प्रमुख द्वारा हस्ताक्षरित सत्यापन फॉर्म",
+        "bn": "শিক্ষাপ্রতিষ্ঠানের প্রধান স্বাক্ষরিত ভেরিফিকেশন ফর্ম"
+      },
+      "required": true
+    },
+    {
+      "id": "aik_doc_gap",
+      "label": {
+        "en": "Year Gap Certificate / self-declaration countersigned by HOI",
+        "hi": "गैप वर्ष प्रमाणपत्र / HOI द्वारा प्रतिहस्ताक्षरित घोषणापत्र",
+        "bn": "ইয়ার গ্যাপ সার্টিফিকেট / HOI স্বাক্ষরিত ঘোষণাপত্র"
+      },
+      "required": true,
+      "when": [
+        {
+          "field": "has_year_gap",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "apply_location": {
+    "en": "Apply online at the Aikyashree WBMDFC portal (wbmdfcscholarship.in), then submit the printed copy to your school/college office.",
+    "hi": "ऐक्यश्री WBMDFC पोर्टल (wbmdfcscholarship.in) पर ऑनलाइन आवेदन करें, फिर प्रिंटेड कॉपी स्कूल/कॉलेज में जमा करें।",
+    "bn": "ঐক্যশ্রী WBMDFC পোর্টালে (wbmdfcscholarship.in) অনলাইনে আবেদন করুন, তারপর প্রিন্ট কপি স্কুল/কলেজে জমা দিন।"
+  },
+  "next_steps": [
+    {
+      "step_number": 1,
+      "instruction": {
+        "en": "Confirm active 2026-27 registration dates on wbmdfcscholarship.in.",
+        "hi": "wbmdfcscholarship.in पर 2026-27 की सक्रिय तिथियां जांचें।",
+        "bn": "wbmdfcscholarship.in-এ ২০২৬-২৭ আবেদনের তারিখ দেখে নিন।"
+      }
+    },
+    {
+      "step_number": 2,
+      "instruction": {
+        "en": "Complete fresh registration, select SVMCM (Minority), and upload mark sheet, income certificate, and bank details.",
+        "hi": "नया पंजीकरण करें, SVMCM (अल्पसंख्यक) चुनें और मार्कशीट, आय प्रमाणपत्र व बैंक विवरण अपलोड करें।",
+        "bn": "নতুন নিবন্ধন করে SVMCM (সংখ্যালঘু) বেছে নিন এবং মার্কশিট, আয়ের শংসাপত্র ও ব্যাংকের তথ্য আপলোড করুন।"
+      }
+    },
+    {
+      "step_number": 3,
+      "instruction": {
+        "en": "Hand the printed application to your institution for online verification by the Head of Institution.",
+        "hi": "ऑनलाइन सत्यापन के लिए प्रिंटेड आवेदन अपने संस्थान में जमा करें।",
+        "bn": "অনলাইন যাচাইয়ের জন্য প্রিন্ট কপি আপনার শিক্ষাপ্রতিষ্ঠানে জমা দিন।"
+      }
+    }
+  ]
+}

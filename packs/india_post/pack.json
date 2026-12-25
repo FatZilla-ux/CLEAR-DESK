@@ -1,0 +1,97 @@
+{
+  "pack_id": "india_post",
+  "title": {
+    "en": "Post Office Savings & Deposits",
+    "hi": "पोस्ट ऑफिस बचत और जमा योजनाएं",
+    "bn": "পোস্ট অফিস সঞ্চয় ও আমানত প্রকল্প"
+  },
+  "description": {
+    "en": "Check Sukanya Samriddhi, Senior Citizen Savings, Monthly Income Scheme, and PPF eligibility before visiting the branch.",
+    "hi": "डाकघर जाने से पहले सुकन्या समृद्धि, वरिष्ठ नागरिक बचत, मासिक आय योजना और PPF पात्रता जांचें।",
+    "bn": "ডাকঘরে যাওয়ার আগে সুকন্যা সমৃদ্ধি, সিনিয়র সিটিজেন সেভিংস, মাসিক আয় প্রকল্প ও PPF যাচাই করুন।"
+  },
+  "state": "All India",
+  "target_group": "post_office_visitors",
+  "supported_languages": ["bn", "hi", "en"],
+  "version": "1.0.0",
+  "last_checked": "2026-12-25",
+  "consent_message_id": "sys_consent",
+  "scheme_files": [
+    "schemes/ssy.json",
+    "schemes/scss.json",
+    "schemes/po_mis.json",
+    "schemes/ppf.json"
+  ],
+  "questions": [
+    {
+      "id": "post_q_resident",
+      "field": "is_resident_indian",
+      "prompt": {
+        "en": "Are you currently a resident Indian?",
+        "hi": "क्या आप वर्तमान में भारत के निवासी हैं?",
+        "bn": "আপনি কি বর্তমানে ভারতের স্থায়ী বাসিন্দা?"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "post_msg_q_resident"
+    },
+    {
+      "id": "post_q_age",
+      "field": "age_years",
+      "prompt": {
+        "en": "What is the applicant's age in completed years?",
+        "hi": "आवेदक की पूर्ण वर्षों में आयु कितनी है?",
+        "bn": "আবেদনকারীর পূর্ণ বয়সের বছর কত?"
+      },
+      "help_text": {
+        "en": "We will ask you to confirm this exact age before checking schemes.",
+        "hi": "योजनाएं जांचने से पहले हम आपसे सही आयु की पुष्टि करवाएंगे।",
+        "bn": "প্রকল্প যাচাইয়ের আগে আমরা সঠিক বয়স নিশ্চিত করতে বলব।"
+      },
+      "answer_type": "integer",
+      "min_value": 1,
+      "max_value": 110,
+      "unit": "yrs",
+      "requires_confirmation": true,
+      "message_id": "post_msg_q_age"
+    },
+    {
+      "id": "post_q_girl_under_10",
+      "field": "has_girl_child_under_10",
+      "prompt": {
+        "en": "Are you opening an account for a girl child below 10 years of age?",
+        "hi": "क्या आप 10 वर्ष से कम उम्र की बालिका के लिए खाता खोल रहे हैं?",
+        "bn": "আপনি কি ১০ বছরের কম বয়সী কন্যাসন্তানের জন্য অ্যাকাউন্ট খুলছেন?"
+      },
+      "help_text": {
+        "en": "Used to check Sukanya Samriddhi Yojana (SSY).",
+        "hi": "सुकन्या समृद्धि योजना (SSY) जांचने के लिए।",
+        "bn": "সুকন্যা সমৃদ্ধি যোজনা (SSY) যাচাইয়ের জন্য।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "post_msg_q_girl"
+    },
+    {
+      "id": "post_q_retired_55",
+      "field": "is_retired_55_to_60",
+      "prompt": {
+        "en": "Have you retired under superannuation or VRS (within the last 1 month)?",
+        "hi": "क्या आप सेवानिवृत्ति या VRS के तहत रिटायर हुए हैं (पिछले 1 महीने के भीतर)?",
+        "bn": "আপনি কি সম্প্রতি (গত ১ মাসের মধ্যে) অবসর বা VRS নিয়েছেন?"
+      },
+      "help_text": {
+        "en": "Lets citizens aged 55–59 qualify for Senior Citizen Savings Scheme (SCSS).",
+        "hi": "55–59 आयु वर्ग के सेवानिवृत्त लोगों को SCSS के लिए पात्र बनाता है।",
+        "bn": "৫৫–৫৯ বছর বয়সী অবসরপ্রাপ্তদের SCSS-এর জন্য যোগ্য করে।"
+      },
+      "answer_type": "boolean",
+      "requires_confirmation": false,
+      "message_id": "post_msg_q_retired",
+      "show_if": [
+        { "field": "age_years", "op": "gte", "value": 55 },
+        { "field": "age_years", "op": "lt", "value": 60 }
+      ]
+    }
+  ]
+}

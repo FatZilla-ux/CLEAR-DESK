@@ -1,0 +1,87 @@
+{
+  "scheme_id": "in_post_scss",
+  "name": {
+    "en": "Senior Citizens Savings Scheme (SCSS)",
+    "hi": "वरिष्ठ नागरिक बचत योजना (SCSS)",
+    "bn": "সিনিয়র সিটিজেন সেভিংস স্কিম (SCSS)"
+  },
+  "department": "Department of Posts / Ministry of Finance, Government of India",
+  "state": "All India",
+  "application_url": "https://www.indiapost.gov.in/",
+  "source_url": "https://www.nsiindia.gov.in/",
+  "alternate_source_urls": ["https://www.indiapost.gov.in/"],
+  "verified_at": "2026-12-25",
+  "effective_from": "2026-01-01",
+  "effective_until": "2027-12-31",
+  "version": "2026.1",
+  "status": "active",
+  "verification_note": {
+    "en": "Verified from India Post & NSI India summaries on 25 Dec 2026. Age 60+ (or 55–59 retired/VRS within 1 month; defense retirees 50+). 5-year tenure extendable by 3 years.",
+    "hi": "25 दिसंबर 2026 को इंडिया पोस्ट व NSI इंडिया से सत्यापित। आयु 60+ (या 55–59 सेवानिवृत्त 1 माह के भीतर)। अवधि 5 वर्ष।",
+    "bn": "২৫ ডিসেম্বর ২০২৬ তারিখে ইন্ডিয়া পোস্ট ও NSI ইন্ডিয়া থেকে যাচাইকৃত। বয়স ৬০+ (বা ৫৫–৫৯ অবসরপ্রাপ্ত)। মেয়াদ ৫ বছর।"
+  },
+  "summary_message_ids": { "likely_eligible": "post_scss_ok" },
+  "eligibility_rules": {
+    "type": "all",
+    "id": "scss_root",
+    "label": { "en": "SCSS eligibility", "hi": "SCSS पात्रता", "bn": "SCSS যোগ্যতা" },
+    "rules": [
+      {
+        "type": "condition",
+        "id": "scss_res",
+        "label": { "en": "Resident Indian", "hi": "भारतीय निवासी", "bn": "ভারতীয় বাসিন্দা" },
+        "field": "is_resident_indian",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "type": "any",
+        "id": "scss_age_or_retired",
+        "label": { "en": "Age 60+ or retired aged 55–59", "hi": "आयु 60+ या 55–59 सेवानिवृत्त", "bn": "বয়স ৬০+ বা ৫৫–৫৯ অবসরপ্রাপ্ত" },
+        "rules": [
+          {
+            "type": "condition",
+            "id": "scss_60_plus",
+            "label": { "en": "Age 60 years or above", "hi": "आयु 60 वर्ष या अधिक", "bn": "বয়স ৬০ বছর বা তার বেশি" },
+            "field": "age_years",
+            "op": "gte",
+            "value": 60
+          },
+          {
+            "type": "all",
+            "id": "scss_55_retired",
+            "label": { "en": "Aged 55–59 with recent retirement/VRS", "hi": "55–59 वर्ष एवं हालिया सेवानिवृत्ति/VRS", "bn": "৫৫–৫৯ বছর ও সাম্প্রতিক অবসর/VRS" },
+            "when": [
+              { "field": "age_years", "op": "gte", "value": 55 },
+              { "field": "age_years", "op": "lt", "value": 60 }
+            ],
+            "rules": [
+              {
+                "type": "condition",
+                "id": "scss_vrs_flag",
+                "label": { "en": "Retired under superannuation/VRS within 1 month", "hi": "पिछले 1 महीने में सेवानिवृत्त/VRS", "bn": "গত ১ মাসের মধ্যে অবসর/VRS" },
+                "field": "is_retired_55_to_60",
+                "op": "eq",
+                "value": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "required_documents": [
+    { "id": "scss_age", "label": { "en": "Age proof (PAN / Voter ID / senior ID)", "hi": "आयु प्रमाण (PAN / वोटर आईडी)", "bn": "বয়সের প্রমাণপত্র (PAN / ভোটার আইডি)" }, "required": true },
+    { "id": "scss_kyc", "label": { "en": "Address proof + 2 passport photos + cheque/deposit slip", "hi": "पता प्रमाण + 2 फोटो + जमा पर्ची/चेक", "bn": "ঠিকানার প্রমাণ + ২টি ছবি + জমার স্লিপ/চেক" }, "required": true },
+    { "id": "scss_retire", "label": { "en": "Retirement/VRS benefit proof (required if aged 55–59)", "hi": "सेवानिवृत्ति/VRS प्रमाण (55–59 आयु हेतु)", "bn": "অবসর/VRS প্রমাণ (৫৫–৫৯ বয়সের জন্য)" }, "required": true, "when": [{ "field": "age_years", "op": "gte", "value": 55 }, { "field": "age_years", "op": "lt", "value": 60 }] }
+  ],
+  "apply_location": {
+    "en": "Apply at any post office branch or designated bank branch.",
+    "hi": "किसी भी डाकघर या नामित बैंक शाखा में आवेदन करें।",
+    "bn": "যেকোনো পোস্ট অফিস বা অনুমোদিত ব্যাংক শাখায় আবেদন করুন।"
+  },
+  "next_steps": [
+    { "step_number": 1, "instruction": { "en": "Confirm the latest quarterly SCSS interest rate at the post office counter.", "hi": "काउंटर पर वर्तमान त्रैमासिक SCSS ब्याज दर जांचें।", "bn": "কাউন্টারে বর্তমান SCSS সুদের হার জেনে নিন।" } },
+    { "step_number": 2, "instruction": { "en": "Submit the SCSS form with KYC documents, nominee details, and deposit (multiples of ₹1,000).", "hi": "KYC, नॉमिनी विवरण और जमा राशि (₹1,000 के गुणज में) सहित फॉर्म जमा करें।", "bn": "KYC, নমিনির তথ্য ও জমা (₹১,০০০-এর গুণিতক) সহ ফর্ম জমা দিন।" } }
+  ]
+}
