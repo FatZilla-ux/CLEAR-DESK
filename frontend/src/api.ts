@@ -11,6 +11,12 @@ import type {
   SpeakResponse,
 } from "./types";
 
+const API_BASE = (import.meta.env.VITE_API_BASE_URL ?? "").trim().replace(/\/+$/, "");
+
+function apiUrl(path: string): string {
+  return `${API_BASE}${path}`;
+}
+
 export class ApiError extends Error {
   status: number;
   constructor(message: string, status: number) {
@@ -36,12 +42,12 @@ async function parseJsonOrThrow<T>(resp: Response): Promise<T> {
 }
 
 export async function fetchHealth(): Promise<HealthResponse> {
-  const resp = await fetch("/health");
+  const resp = await fetch(apiUrl("/health"));
   return parseJsonOrThrow<HealthResponse>(resp);
 }
 
 export async function fetchPacks(language: Language): Promise<PackSummary[]> {
-  const resp = await fetch(`/v1/packs?language=${encodeURIComponent(language)}`);
+  const resp = await fetch(apiUrl(`/v1/packs?language=${encodeURIComponent(language)}`));
   return parseJsonOrThrow<PackSummary[]>(resp);
 }
 
@@ -50,7 +56,7 @@ export async function createSession(
   language: Language,
   consentAccepted: boolean,
 ): Promise<CreateSessionResponse> {
-  const resp = await fetch("/v1/sessions", {
+  const resp = await fetch(apiUrl("/v1/sessions"), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -72,7 +78,7 @@ export async function submitJsonAnswer(
     source?: "tap" | "text";
   },
 ): Promise<AnswerResponse> {
-  const resp = await fetch(`/v1/sessions/${encodeURIComponent(sessionId)}/answer`, {
+  const resp = await fetch(apiUrl(`/v1/sessions/${encodeURIComponent(sessionId)}/answer`), {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -91,7 +97,7 @@ export async function submitVoiceAnswer(
 ): Promise<AnswerResponse> {
   const form = new FormData();
   form.append("file", blob, filename);
-  const resp = await fetch(`/v1/sessions/${encodeURIComponent(sessionId)}/answer`, {
+  const resp = await fetch(apiUrl(`/v1/sessions/${encodeURIComponent(sessionId)}/answer`), {
     method: "POST",
     headers: { Authorization: `Bearer ${token}` },
     body: form,
@@ -103,7 +109,7 @@ export async function requestSpeech(
   messageId: string,
   language: Language,
 ): Promise<SpeakResponse> {
-  const resp = await fetch("/v1/speak", {
+  const resp = await fetch(apiUrl("/v1/speak"), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ message_id: messageId, language }),
@@ -115,7 +121,7 @@ export async function deleteSession(
   sessionId: string,
   token: string,
 ): Promise<{ session_id: string; deleted: boolean; message: string }> {
-  const resp = await fetch(`/v1/sessions/${encodeURIComponent(sessionId)}`, {
+  const resp = await fetch(apiUrl(`/v1/sessions/${encodeURIComponent(sessionId)}`), {
     method: "DELETE",
     headers: { Authorization: `Bearer ${token}` },
   });
@@ -126,7 +132,7 @@ export async function goBackOneStep(
   sessionId: string,
   token: string,
 ): Promise<BackResponse> {
-  const resp = await fetch(`/v1/sessions/${encodeURIComponent(sessionId)}/back`, {
+  const resp = await fetch(apiUrl(`/v1/sessions/${encodeURIComponent(sessionId)}/back`), {
     method: "POST",
     headers: { Authorization: `Bearer ${token}` },
   });
@@ -138,7 +144,7 @@ export async function askAssistantText(
   token: string,
   question: string,
 ): Promise<AskResponse> {
-  const resp = await fetch(`/v1/sessions/${encodeURIComponent(sessionId)}/ask`, {
+  const resp = await fetch(apiUrl(`/v1/sessions/${encodeURIComponent(sessionId)}/ask`), {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -157,7 +163,7 @@ export async function askAssistantVoice(
 ): Promise<AskResponse> {
   const form = new FormData();
   form.append("file", blob, filename);
-  const resp = await fetch(`/v1/sessions/${encodeURIComponent(sessionId)}/ask`, {
+  const resp = await fetch(apiUrl(`/v1/sessions/${encodeURIComponent(sessionId)}/ask`), {
     method: "POST",
     headers: { Authorization: `Bearer ${token}` },
     body: form,
@@ -170,7 +176,7 @@ export async function askPublicAssistantText(
   language: Language,
   packId = "wb_students",
 ): Promise<AskResponse> {
-  const resp = await fetch("/v1/ask", {
+  const resp = await fetch(apiUrl("/v1/ask"), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ question, language, pack_id: packId }),
@@ -186,7 +192,7 @@ export async function askPublicAssistantVoice(
   const form = new FormData();
   form.append("file", blob, filename);
   form.append("language", language);
-  const resp = await fetch("/v1/ask", {
+  const resp = await fetch(apiUrl("/v1/ask"), {
     method: "POST",
     body: form,
   });
@@ -194,7 +200,7 @@ export async function askPublicAssistantVoice(
 }
 
 export async function fetchDemoProfiles(): Promise<DemoProfileSummary[]> {
-  const resp = await fetch("/v1/demo-profiles");
+  const resp = await fetch(apiUrl("/v1/demo-profiles"));
   return parseJsonOrThrow<DemoProfileSummary[]>(resp);
 }
 
@@ -203,7 +209,7 @@ export async function startDemoSession(
   language: Language,
   packId = "wb_students",
 ): Promise<DemoSessionResponse> {
-  const resp = await fetch("/v1/demo-session", {
+  const resp = await fetch(apiUrl("/v1/demo-session"), {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({

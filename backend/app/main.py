@@ -46,6 +46,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         allow_headers=["Authorization", "Content-Type"],
     )
 
+    @app.get("/", include_in_schema=False)
+    def root() -> dict[str, str]:
+        return {"service": "ClearDesk API", "status": "ok"}
+
     app.include_router(v1_router)
     return app
 
