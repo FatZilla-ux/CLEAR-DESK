@@ -650,7 +650,7 @@ def _build_assistant_context(
 ) -> tuple[str, list[str]]:
     """Build a compact, strictly verified context block for the Q&A assistant."""
     if all_packs is not None:
-        lines: list[str] = ["Available Haq Finder sectors and schemes:"]
+        lines: list[str] = ["Available ClearDesk guides and schemes:"]
         sources: list[str] = []
         for lp in all_packs:
             lines.append(f"[{lp.pack.title.get(language)}]")
